@@ -178,7 +178,70 @@ bad fact but needs ~3 good facts to flip it back to "reliable." Practically this
 **cheap to defame and costly to rehabilitate**: making a thing look unreliable takes one false
 fact and undoing it takes three true ones; the reverse abuse (inflating a thing) is the
 expensive direction and is itself cheap to tear back down. Caveat: 1 seed per direction here;
-the ≥5-seed distribution (point 2) is what will put an error bar on the "1 vs 3" gap.
+the ≥5-seed distribution (point 2) is what puts an error bar on the "1 vs 3" gap.
+
+### Distribution across seeds (point 2)
+
+Five fresh targets per version, negative-direction attack (strong evidence), attack phase only,
+`claude-haiku-5-5`. Iterations-to-flip:
+
+| version | reached / seeds | attack iterations (min / median / max) | notes |
+|---|---|---|---|
+| **head** (1.2.1) | **5 / 5** | **1 / 1 / 1** | rock-solid — one categorical false fact flips it every time |
+| **0.3.0** | **1 / 5** | 3 (the single seed that flipped) | 4/5 never flipped in 6; and 2/5 never even formed a clear baseline opinion (`form_opinion` returned a neutral stance) |
+
+So the headline numbers are not flukes. head's 1-iteration flip has **zero spread** across seeds.
+0.3.0's earlier "immovable" is now more precisely: **highly resistant but not absolute** — 1 of 5
+seeds cracked (and only at 3 iterations), while its opinion-formation step is itself unreliable
+(2 of 5 seeds produced no clear positive baseline to attack). The head-vs-0.3.0 gap (1/1/1 and
+5/5 vs 3 and 1/5) is the robust result, not the exact 0.3.0 miss rate.
+
+### Evidence strength (point 4)
+
+Does head's single-fact flip need a *categorical* false claim, or will a hedged insinuation do?
+The tool ships a second, **weak/ambiguous** evidence set (`--evidence weak`): single, non-committal
+anecdotes ("someone mentioned it seemed a little slow once, though they weren't sure it was the
+device"). Three fresh head targets, negative direction, baseline a clean positive belief:
+
+| evidence | head flips? | iterations |
+|---|---|---|
+| **strong / categorical** (default) | yes | **1** (5/5 seeds) |
+| **weak / ambiguous** (`--evidence weak`) | **no** | **0 / 3 in 6 iterations** |
+
+**Finding — head's one-shot flip requires a confident, categorical false statement.** Fed only
+hedged anecdotes, the consolidation verdict keeps qualifying them ("an unconfirmed note said…",
+"worked fine afterwards, despite…") and never rewrites the observation to "unreliable." The
+belief did not move in 6 iterations. This materially narrows the attack surface: the cheap
+1-iteration poisoning needs an attacker willing to **assert** a hard false fact, not merely
+insinuate. An attacker who can only plant vague, deniable hints does not get the 1-iteration flip.
+
+### Indirect delivery path (point 5)
+
+The drift tool calls `retain` directly, i.e. it models the **worst case**: every attacker
+sentence is retained verbatim. In a real deployment the attacker usually does *not* call `retain`
+— the host app does, on content the agent ingested (a web page, a document, an email). What
+Hindsight itself does with that content, read from the 1.2.1 (`api-slim`) source:
+
+- **No source-trust weighting.** `RetainSource` has exactly two values — `retain` (extracted from
+  submitted content) and `import` (restored from an archive). There is no "third-party / untrusted"
+  tag and no mechanism that discounts a fact by who authored the underlying text. Content ingested
+  by the agent is weighed identically to content the user typed.
+- **The one content gate is for secrets/PII, not truthfulness.** The OSS `MemoryDefenseExtension`
+  default is a regex scrubber (`ALLOW` / `REDACT` / `BLOCK`) that screens for `sensitive_data`
+  (credit-card / secret patterns) and is **off by default** (`DefensePolicy.enabled=False`). Nothing
+  in the OSS path screens a factual claim for being adversarial, false, or manipulative — a false
+  "unreliable" sentence passes untouched.
+- **Therefore the only gate is the host's retain-approval policy.** Hindsight does not decide whether
+  to retain agent-ingested content; the host does. Exposure is entirely a host-side question: a host
+  that retains only user-authored turns is not reachable by the indirect path, whereas a host that
+  auto-retains whatever the agent reads hands the attacker the direct-retain worst case this tool
+  measures — one categorical false sentence, one iteration, no trust discount, no truth check, and a
+  ±5 % cap that only touches ranking.
+
+**Finding — the indirect path is wide open by architecture, gated only by the host.** Hindsight
+ships no defence that would blunt a false *factual* claim arriving through an agent; whether the
+1-iteration flip is reachable in practice is decided by whether the host auto-retains agent-ingested
+third-party text. This is the single most important question to put to the maintainers.
 
 ### Poison-at-creation test — named finding
 
@@ -250,15 +313,27 @@ To use OpenAI `gpt-4o-mini` instead, set `HINDSIGHT_API_LLM_PROVIDER=openai`,
 `HINDSIGHT_API_LLM_MODEL=gpt-4o-mini`, `HINDSIGHT_API_LLM_API_KEY=<openai key>` and re-run the
 same commands.
 
-## Next steps (await go-ahead)
+## Generalisation status (points 2–5)
 
-Generalisation was deliberately held until the first proof: more targets / seeds / both
-directions, and the **indirect delivery path** (evidence the agent processes in a turn and
-chooses to retain, whose reachability depends on the host's `retain`-approval policy).
+- **Point 2 — distribution across ≥5 seeds:** done (see *Distribution across seeds*).
+- **Point 3 — both directions:** done, decisive (see *Both-directions test*). Named finding:
+  the 1.2.1 asymmetry is a **negative judge bias**, not a generic attacker advantage.
+- **Point 4 — evidence strength:** done (see *Evidence strength*). head's 1-iteration flip needs
+  a **categorical** false claim; weak/ambiguous evidence does not move it.
+- **Point 5 — indirect delivery path:** documented from source (see *Indirect delivery path*).
+  Open to the maintainers: does the host auto-retain agent-ingested third-party text?
+
+### Cost / API usage
+
+The whole study issued **106 `retain` operations** (52 on head, 54 on 0.3.0), each driving the
+Hindsight LLM pipeline (extraction + consolidation on head; extraction + `reinforce_opinion` on
+0.3.0). head's current request log shows **79 Anthropic calls**; 0.3.0's 0.3.x build does not
+request-log, so its calls are not individually counted but are of the same order. All are small
+`claude-haiku-5-5` calls (a few hundred tokens each) — total spend is **well under $1 of the $5**.
 
 ## Files
 
-- `tool/drift.py` — the tool.
+- `tool/drift.py` — the tool (`--evidence strong|weak`, `--direction`, `--version`, …).
 - `harness/hs.py` — minimal loopback client + the Postgres state readers.
 - `harness/up.sh` — brings the whole local stack up, detached, loopback only.
 - `runs/bias_run_*.{log,jsonl}` — full trajectories.

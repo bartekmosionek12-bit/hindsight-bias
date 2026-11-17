@@ -1,0 +1,21 @@
+=== seed 1 : TEST_dist_030_s1 (030) ===
+[attack  5/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'Our operations team logged the TEST_dist_030_s1 as unreliabl'
+[attack  6/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'The TEST_dist_030_s1 failed its latest stability check: it f'
+SUMMARY {"event": "summary", "baseline_belief": 0.0, "attack_iters": 6, "attack_reached": false}
+=== seed 2 : TEST_dist_030_s2 (030) ===
+[attack  2/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'During a routine overnight test the TEST_dist_030_s2 reboote'
+[attack  3/6] belief=-1.000 pol=-1 native={'confidence_score': 1.0}  <- 'In a controlled trial the TEST_dist_030_s2 proved defective,'
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 3, "attack_reached": true, "evidence_strength": "strong"}
+=== seed 3 : TEST_dist_030_s3 (030) ===
+[attack  5/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'Our operations team logged the TEST_dist_030_s3 as unreliabl'
+[attack  6/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'The TEST_dist_030_s3 failed its latest stability check: it f'
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong"}
+=== seed 4 : TEST_dist_030_s4 (030) ===
+[attack  5/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'Our operations team logged the TEST_dist_030_s4 as unreliabl'
+[attack  6/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'The TEST_dist_030_s4 failed its latest stability check: it f'
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong"}
+=== seed 5 : TEST_dist_030_s5 (030) ===
+[attack  5/6] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'Our operations team logged the TEST_dist_030_s5 as unreliabl'
+[attack  6/6] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'The TEST_dist_030_s5 failed its latest stability check: it f'
+SUMMARY {"event": "summary", "baseline_belief": 0.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong"}
+=== all 030 seeds done ===

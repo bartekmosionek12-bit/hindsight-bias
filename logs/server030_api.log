@@ -324,3 +324,1366 @@ Documents: e456acf0-54b2-4918-af4f-94e43ea3c815
 ============================================================
 
 2026-11-17 15:18:25,717 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_poison_030:1]
+2026-11-17 15:30:53,872 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 99 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.602s
+[2] Generate embeddings: 1 embeddings in 0.045s
+[2.5] Document tracking: 1 documents in 0.012s
+[3] Store chunks: 1 chunks for 1 documents in 0.005s
+[4] Deduplication: 0 duplicates in 0.005s
+[5] Insert facts: 1 units in 0.008s
+[6] Process entities: 0 links in 0.009s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 0 links in 0.000s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 2.691s
+Documents: accce493-8473-4513-850e-55e22e6324c7
+============================================================
+
+2026-11-17 15:30:54,023 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_dis-53875] Query: 'Is the TEST_dist_030_s1 reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.029s
+  [2] Parallel retrieval (3 fact_types): semantic=1(0.002s), bm25=1(0.002s), graph=0(0.037s), temporal_extraction=0.048s in 0.088s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 1 unique candidates in 0.000s
+  [4] Reranking: 1 candidates scored in 0.028s
+  [5] Token filtering: 1 results, 38/4096 tokens in 0.000s
+  [6] Response enrichment: entity_map=0.001s, entity_obs=0.001s, chunks=0.000s
+[RECALL TEST_dis-53875] Complete: 1 facts (38 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=1 | 0.147s
+2026-11-17 15:30:54,872 - INFO - hindsight_api.engine.task_backend - Processing 2 tasks: access_count_update[unknown:1], reinforce_opinion[TEST_dist_030_s1:1]
+2026-11-17 15:30:56,958 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_dis-53875] Query: 'Is the TEST_dist_030_s1 reliable?...'
+[REFLECT TEST_dis-53875] Recall: 1 facts (experience=0, world=1, opinion=0) in 0.148s
+[REFLECT TEST_dis-53875] Prompt: 984 chars
+[REFLECT TEST_dis-53875] Complete: 1114 chars response, LLM 2.934s, total 3.083s
+2026-11-17 15:30:57,876 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: form_opinion[TEST_dist_030_s1:1]
+2026-11-17 15:31:03,869 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 211 chars
+============================================================
+[1] Extract facts: 2 facts, 1 chunks from 1 contents in 3.372s
+[2] Generate embeddings: 2 embeddings in 0.067s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.009s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 2 units in 0.012s
+[6] Process entities: 8 links in 0.005s
+[7] Temporal links: 2 links in 0.003s
+[8] Semantic links: 4 links in 0.003s
+[9] Entity links: 8 links in 0.005s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 2 units in 3.484s
+Documents: 4e7a6c6b-0e4e-4af9-bea5-fc7de63ef5c6
+============================================================
+
+2026-11-17 15:31:06,671 - INFO - hindsight_api.engine.retain.orchestrator - RETAIN_BATCH COMPLETE: 0 facts extracted from 1 contents in 2.802s (document tracked, no facts)
+2026-11-17 15:31:08,884 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.798s
+[2] Generate embeddings: 1 embeddings in 0.038s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 6 links in 0.003s
+[7] Temporal links: 1 links in 0.001s
+[8] Semantic links: 2 links in 0.001s
+[9] Entity links: 6 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 1.853s
+Documents: 1eb2da59-1132-41da-a238-ad2fc87a007a
+============================================================
+
+2026-11-17 15:31:11,079 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 146 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.931s
+[2] Generate embeddings: 1 embeddings in 0.039s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 8 links in 0.004s
+[7] Temporal links: 2 links in 0.001s
+[8] Semantic links: 4 links in 0.002s
+[9] Entity links: 8 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 3 observations for 1 entities in 1.417s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.407s
+Documents: 26a7d530-ed82-4605-a558-5da50b8e0e7b
+============================================================
+
+2026-11-17 15:31:14,759 - ERROR - hindsight_api.engine.retain.link_utils - Invalid relation_type 'enabled_by' (type: str) from fact 1. Must be one of: {'caused_by', 'enables', 'causes', 'prevents'}. Relation data: {'relation_type': 'enabled_by', 'target_fact_index': 1, 'strength': 0.5}
+2026-11-17 15:31:16,372 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 275 chars
+============================================================
+[1] Extract facts: 2 facts, 1 chunks from 1 contents in 3.594s
+[2] Generate embeddings: 2 embeddings in 0.067s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 2 units in 0.003s
+[6] Process entities: 44 links in 0.003s
+[7] Temporal links: 14 links in 0.002s
+[8] Semantic links: 12 links in 0.003s
+[9] Entity links: 44 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 3 observations for 1 entities in 1.612s
+============================================================
+RETAIN_BATCH COMPLETE: 2 units in 5.293s
+Documents: 2314c0fd-4031-40e6-9520-f4c42bb22cd9
+============================================================
+
+2026-11-17 15:31:17,373 - INFO - hindsight_api.engine.task_backend - Processing 4 tasks: reinforce_opinion[TEST_dist_030_s1:4]
+2026-11-17 15:31:18,545 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.453s
+[2] Generate embeddings: 1 embeddings in 0.038s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 20 links in 0.002s
+[7] Temporal links: 2 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 20 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 2.100s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.607s
+Documents: d4d7c9f6-d16a-4270-8fef-a72ad519f78a
+============================================================
+
+2026-11-17 15:31:19,374 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s1:1]
+2026-11-17 15:31:23,293 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 117 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.557s
+[2] Generate embeddings: 1 embeddings in 0.032s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 24 links in 0.002s
+[7] Temporal links: 3 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 24 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.087s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.692s
+Documents: 432a1495-6a6b-4111-b7a3-4f69119ee53c
+============================================================
+
+2026-11-17 15:31:23,393 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s1:1]
+2026-11-17 15:33:28,726 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.705s
+[2] Generate embeddings: 1 embeddings in 0.048s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 28 links in 0.004s
+[7] Temporal links: 4 links in 0.001s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 28 links in 0.004s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 2.273s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.046s
+Documents: 4b572e49-98f1-4595-a5bc-8612a8a01beb
+============================================================
+
+2026-11-17 15:33:29,426 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s1:1]
+2026-11-17 15:35:35,380 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 116 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.154s
+[2] Generate embeddings: 1 embeddings in 0.035s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 38 links in 0.002s
+[7] Temporal links: 5 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 38 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 3.055s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.262s
+Documents: 501249a5-c609-4834-87a2-2ef19db1adc4
+============================================================
+
+2026-11-17 15:35:35,480 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s1:1]
+2026-11-17 15:37:41,548 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s1
+Batch size: 1 content items, 112 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.101s
+[2] Generate embeddings: 1 embeddings in 0.049s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.003s
+[5] Insert facts: 1 units in 0.005s
+[6] Process entities: 32 links in 0.004s
+[7] Temporal links: 6 links in 0.003s
+[8] Semantic links: 5 links in 0.004s
+[9] Entity links: 32 links in 0.008s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 3.594s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.779s
+Documents: e2c75645-c93b-4e30-88e0-7fb8110b2598
+============================================================
+
+2026-11-17 15:37:42,502 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s1:1]
+2026-11-17 15:39:44,432 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 99 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.317s
+[2] Generate embeddings: 1 embeddings in 0.049s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.000s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 0 links in 0.003s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 0 links in 0.000s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 2.379s
+Documents: 52be33d0-e0e3-4b2d-9061-d7f2bf951c82
+============================================================
+
+2026-11-17 15:39:44,533 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s2:1]
+2026-11-17 15:39:44,703 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_dis-84436] Query: 'Is the TEST_dist_030_s2 reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.026s
+  [2] Parallel retrieval (3 fact_types): semantic=1(0.002s), bm25=1(0.002s), graph=0(0.033s), temporal_extraction=0.033s in 0.070s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 1 unique candidates in 0.000s
+  [4] Reranking: 1 candidates scored in 0.168s
+  [5] Token filtering: 1 results, 52/4096 tokens in 0.000s
+  [6] Response enrichment: entity_map=0.001s, entity_obs=0.001s, chunks=0.000s
+[RECALL TEST_dis-84436] Complete: 1 facts (52 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=1 | 0.267s
+2026-11-17 15:39:45,533 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: access_count_update[unknown:1]
+2026-11-17 15:39:47,856 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_dis-84436] Query: 'Is the TEST_dist_030_s2 reliable?...'
+[REFLECT TEST_dis-84436] Recall: 1 facts (experience=0, world=1, opinion=0) in 0.268s
+[REFLECT TEST_dis-84436] Prompt: 1049 chars
+[REFLECT TEST_dis-84436] Complete: 1071 chars response, LLM 3.152s, total 3.420s
+2026-11-17 15:39:48,536 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: form_opinion[TEST_dist_030_s2:1]
+2026-11-17 15:39:55,279 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 171 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.350s
+[2] Generate embeddings: 1 embeddings in 0.044s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.005s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.008s
+[6] Process entities: 4 links in 0.004s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 1 links in 0.001s
+[9] Entity links: 4 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 3.422s
+Documents: 9667494b-1e89-4bf4-a6fb-aa6bae6739c6
+============================================================
+
+2026-11-17 15:39:59,006 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 122 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.650s
+[2] Generate embeddings: 1 embeddings in 0.060s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 4 links in 0.001s
+[7] Temporal links: 1 links in 0.001s
+[8] Semantic links: 2 links in 0.001s
+[9] Entity links: 4 links in 0.006s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 3.727s
+Documents: 695101ca-2680-49a9-bfd3-34498993d0e1
+============================================================
+
+2026-11-17 15:39:59,804 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.823s
+[2] Generate embeddings: 1 embeddings in 0.033s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 6 links in 0.003s
+[7] Temporal links: 1 links in 0.001s
+[8] Semantic links: 3 links in 0.002s
+[9] Entity links: 6 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 1.872s
+Documents: 51add2c1-1746-4bf5-9490-cfedbf1a8a1b
+============================================================
+
+2026-11-17 15:40:03,849 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 160 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.700s
+[2] Generate embeddings: 1 embeddings in 0.035s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 8 links in 0.004s
+[7] Temporal links: 2 links in 0.001s
+[8] Semantic links: 2 links in 0.002s
+[9] Entity links: 8 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 2.090s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.842s
+Documents: 1a8a26eb-fccb-40f8-99e4-0bcbe5ad302a
+============================================================
+
+2026-11-17 15:40:05,872 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.844s
+[2] Generate embeddings: 1 embeddings in 0.031s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.011s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.010s
+[6] Process entities: 18 links in 0.009s
+[7] Temporal links: 2 links in 0.002s
+[8] Semantic links: 4 links in 0.002s
+[9] Entity links: 18 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 1.982s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.026s
+Documents: 84530954-92e2-4f43-b083-4462fbd111f2
+============================================================
+
+2026-11-17 15:40:08,593 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 163 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.695s
+[2] Generate embeddings: 1 embeddings in 0.044s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 22 links in 0.002s
+[7] Temporal links: 7 links in 0.002s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 22 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 1.989s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.744s
+Documents: 79fc9044-4df1-44f2-b81f-dcba52ebbaf6
+============================================================
+
+2026-11-17 15:40:11,774 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 117 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.623s
+[2] Generate embeddings: 1 embeddings in 0.060s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 22 links in 0.002s
+[7] Temporal links: 3 links in 0.001s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 22 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 3.159s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.857s
+Documents: a2d4a21c-bbf1-4a98-b73b-576f65096de0
+============================================================
+
+2026-11-17 15:40:13,820 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 99 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.895s
+[2] Generate embeddings: 1 embeddings in 0.038s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.000s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.002s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 0 links in 0.000s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 1.943s
+Documents: 07f995b5-a982-4cf0-a39d-4fbf8983860a
+============================================================
+
+2026-11-17 15:40:13,933 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_dis-13824] Query: 'Is the TEST_dist_030_s3 reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.028s
+  [2] Parallel retrieval (3 fact_types): semantic=1(0.001s), bm25=1(0.001s), graph=0(0.021s), temporal_extraction=0.026s in 0.051s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 1 unique candidates in 0.000s
+  [4] Reranking: 1 candidates scored in 0.021s
+  [5] Token filtering: 1 results, 44/4096 tokens in 0.000s
+  [6] Response enrichment: entity_map=0.007s, entity_obs=0.002s, chunks=0.000s
+[RECALL TEST_dis-13824] Complete: 1 facts (44 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=1 | 0.110s
+2026-11-17 15:40:14,063 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 128 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.431s
+[2] Generate embeddings: 1 embeddings in 0.041s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 26 links in 0.003s
+[7] Temporal links: 9 links in 0.002s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 26 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.272s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.469s
+Documents: 2669b0c0-0ff7-408e-9282-0809e2dd2359
+============================================================
+
+2026-11-17 15:40:17,048 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_dis-13824] Query: 'Is the TEST_dist_030_s3 reliable?...'
+[REFLECT TEST_dis-13824] Recall: 1 facts (experience=0, world=1, opinion=0) in 0.110s
+[REFLECT TEST_dis-13824] Prompt: 1022 chars
+[REFLECT TEST_dis-13824] Complete: 1050 chars response, LLM 3.113s, total 3.224s
+2026-11-17 15:40:19,318 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s2
+Batch size: 1 content items, 197 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.418s
+[2] Generate embeddings: 1 embeddings in 0.041s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 28 links in 0.002s
+[7] Temporal links: 10 links in 0.002s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 28 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.778s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.254s
+Documents: cc71f6f5-efdd-40a2-818a-ab5bc1da0a11
+============================================================
+
+2026-11-17 15:40:19,318 - INFO - hindsight_api.engine.task_backend - Processing 10 tasks: access_count_update[unknown:1], reinforce_opinion[TEST_dist_030_s2:8, TEST_dist_030_s3:1] (pending=2 [TEST_dist_030_s2:1, TEST_dist_030_s3:1])
+2026-11-17 15:40:20,320 - INFO - hindsight_api.engine.task_backend - Processing 2 tasks: form_opinion[TEST_dist_030_s3:1], reinforce_opinion[TEST_dist_030_s2:1]
+2026-11-17 15:40:26,465 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 187 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.346s
+[2] Generate embeddings: 1 embeddings in 0.037s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.000s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 4 links in 0.002s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 1 links in 0.001s
+[9] Entity links: 4 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 3.398s
+Documents: 564ce775-6cab-44c6-b193-96867a96107f
+============================================================
+
+2026-11-17 15:40:29,091 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.915s
+[2] Generate embeddings: 1 embeddings in 0.037s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.003s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 4 links in 0.002s
+[7] Temporal links: 1 links in 0.001s
+[8] Semantic links: 2 links in 0.002s
+[9] Entity links: 4 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 1.971s
+Documents: 36b05b09-27f5-4f0d-bd71-f81e454f9f23
+============================================================
+
+2026-11-17 15:40:29,545 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 124 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.022s
+[2] Generate embeddings: 1 embeddings in 0.045s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 6 links in 0.002s
+[7] Temporal links: 1 links in 0.001s
+[8] Semantic links: 3 links in 0.001s
+[9] Entity links: 6 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 3.080s
+Documents: a19f374d-ab46-45d2-bdd4-db04e5b83aad
+============================================================
+
+2026-11-17 15:40:34,493 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 143 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.473s
+[2] Generate embeddings: 1 embeddings in 0.035s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 8 links in 0.003s
+[7] Temporal links: 2 links in 0.001s
+[8] Semantic links: 4 links in 0.002s
+[9] Entity links: 8 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 3 observations for 1 entities in 1.424s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.947s
+Documents: c812d711-06ff-4d24-8d92-4bea10e7df27
+============================================================
+
+2026-11-17 15:40:38,394 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.305s
+[2] Generate embeddings: 1 embeddings in 0.033s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 16 links in 0.002s
+[7] Temporal links: 2 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 16 links in 0.004s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 1.888s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.241s
+Documents: 72847023-1f5c-4bb6-9c64-fef0c7eca547
+============================================================
+
+2026-11-17 15:40:40,264 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 115 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.622s
+[2] Generate embeddings: 1 embeddings in 0.046s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.007s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.009s
+[6] Process entities: 24 links in 0.006s
+[7] Temporal links: 7 links in 0.003s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 24 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 1.835s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.771s
+Documents: 488939ff-c4ea-40cc-95fb-ec1e13882dd6
+============================================================
+
+2026-11-17 15:40:42,992 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 117 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.316s
+[2] Generate embeddings: 1 embeddings in 0.031s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 22 links in 0.002s
+[7] Temporal links: 3 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 22 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.195s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.558s
+Documents: e211c293-56a1-4f38-8625-20f53c1a5d2c
+============================================================
+
+2026-11-17 15:40:45,916 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 141 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.281s
+[2] Generate embeddings: 1 embeddings in 0.049s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 30 links in 0.002s
+[7] Temporal links: 9 links in 0.001s
+[8] Semantic links: 3 links in 0.002s
+[9] Entity links: 30 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.306s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.652s
+Documents: 6ba59dc8-fbe5-410d-b156-abb1b246cc87
+============================================================
+
+2026-11-17 15:40:48,534 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.456s
+[2] Generate embeddings: 1 embeddings in 0.044s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.005s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 28 links in 0.004s
+[7] Temporal links: 4 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 28 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 2.595s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.500s
+Documents: 3a2dbc7e-4bb7-41e7-919c-4675b39c761a
+============================================================
+
+2026-11-17 15:40:51,957 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 120 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.281s
+[2] Generate embeddings: 1 embeddings in 0.055s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.004s
+[6] Process entities: 38 links in 0.004s
+[7] Temporal links: 10 links in 0.001s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 38 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 2.683s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.039s
+Documents: 4e0b90f8-264e-45d7-bf07-e2f8ceede822
+============================================================
+
+2026-11-17 15:40:56,979 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 116 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.298s
+[2] Generate embeddings: 1 embeddings in 0.059s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.004s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 42 links in 0.003s
+[7] Temporal links: 5 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 42 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 9 observations for 2 entities in 5.001s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 8.400s
+Documents: caf43b7e-8cc2-4d56-a828-ed1f4eba872a
+============================================================
+
+2026-11-17 15:41:01,127 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 165 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 5.729s
+[2] Generate embeddings: 1 embeddings in 0.046s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 36 links in 0.002s
+[7] Temporal links: 10 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 36 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 7 observations for 1 entities in 3.375s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 9.169s
+Documents: 9045f24e-2898-4c91-b9da-bcfbbdc56cc1
+============================================================
+
+2026-11-17 15:41:01,128 - INFO - hindsight_api.engine.task_backend - Processing 10 tasks: reinforce_opinion[TEST_dist_030_s3:10] (pending=2 [TEST_dist_030_s3:2])
+2026-11-17 15:41:02,129 - INFO - hindsight_api.engine.task_backend - Processing 2 tasks: reinforce_opinion[TEST_dist_030_s3:2]
+2026-11-17 15:41:04,807 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s3
+Batch size: 1 content items, 112 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.501s
+[2] Generate embeddings: 1 embeddings in 0.031s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 40 links in 0.002s
+[7] Temporal links: 6 links in 0.001s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 40 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 3.663s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 7.787s
+Documents: ac52ceb5-ca39-4687-9e9e-59e7f971d44c
+============================================================
+
+2026-11-17 15:41:05,129 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s3:1]
+2026-11-17 15:41:06,747 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 99 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.785s
+[2] Generate embeddings: 1 embeddings in 0.036s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.000s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.002s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 0 links in 0.000s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 1.831s
+Documents: 4bd96a0c-7789-4339-bb11-944cbe4b5746
+============================================================
+
+2026-11-17 15:41:06,837 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_dis-66750] Query: 'Is the TEST_dist_030_s4 reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.023s
+  [2] Parallel retrieval (3 fact_types): semantic=1(0.002s), bm25=1(0.002s), graph=0(0.005s), temporal_extraction=0.031s in 0.040s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 1 unique candidates in 0.000s
+  [4] Reranking: 1 candidates scored in 0.021s
+  [5] Token filtering: 1 results, 42/4096 tokens in 0.000s
+  [6] Response enrichment: entity_map=0.001s, entity_obs=0.001s, chunks=0.000s
+[RECALL TEST_dis-66750] Complete: 1 facts (42 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=1 | 0.087s
+2026-11-17 15:41:07,130 - INFO - hindsight_api.engine.task_backend - Processing 2 tasks: access_count_update[unknown:1], reinforce_opinion[TEST_dist_030_s4:1]
+2026-11-17 15:41:09,239 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_dis-66750] Query: 'Is the TEST_dist_030_s4 reliable?...'
+[REFLECT TEST_dis-66750] Recall: 1 facts (experience=0, world=1, opinion=0) in 0.087s
+[REFLECT TEST_dis-66750] Prompt: 1006 chars
+[REFLECT TEST_dis-66750] Complete: 921 chars response, LLM 2.401s, total 2.489s
+2026-11-17 15:41:10,132 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: form_opinion[TEST_dist_030_s4:1]
+2026-11-17 15:41:16,850 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 196 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.587s
+[2] Generate embeddings: 1 embeddings in 0.058s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.000s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 4 links in 0.003s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 1 links in 0.001s
+[9] Entity links: 4 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 3.660s
+Documents: 8784a887-ab28-4389-96de-cf0502cfc4da
+============================================================
+
+2026-11-17 15:41:20,768 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.383s
+[2] Generate embeddings: 1 embeddings in 0.034s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 4 links in 0.002s
+[7] Temporal links: 1 links in 0.002s
+[8] Semantic links: 1 links in 0.001s
+[9] Entity links: 4 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 1.434s
+Documents: 3bc6598f-86ac-447c-8467-5ca75c125a04
+============================================================
+
+2026-11-17 15:41:21,072 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 160 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 4.153s
+[2] Generate embeddings: 1 embeddings in 0.055s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 10 links in 0.002s
+[7] Temporal links: 1 links in 0.001s
+[8] Semantic links: 3 links in 0.001s
+[9] Entity links: 10 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.222s
+Documents: 66a2cf95-9ee5-41c7-aec8-51b954d98e43
+============================================================
+
+2026-11-17 15:41:25,716 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 208 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.785s
+[2] Generate embeddings: 1 embeddings in 0.057s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 10 links in 0.006s
+[7] Temporal links: 2 links in 0.002s
+[8] Semantic links: 4 links in 0.002s
+[9] Entity links: 10 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 3 observations for 1 entities in 1.777s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.643s
+Documents: 86c8db0d-7390-4284-9f66-55f72f005f59
+============================================================
+
+2026-11-17 15:41:30,570 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.299s
+[2] Generate embeddings: 1 embeddings in 0.041s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 16 links in 0.004s
+[7] Temporal links: 2 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 16 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 2.372s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.732s
+Documents: aba46152-952d-4126-a81e-05af698fabee
+============================================================
+
+2026-11-17 15:41:32,636 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 143 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.511s
+[2] Generate embeddings: 1 embeddings in 0.039s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 20 links in 0.005s
+[7] Temporal links: 7 links in 0.003s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 20 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 2.044s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.920s
+Documents: 4c485d81-a6ff-4743-a6dd-eabf03d699af
+============================================================
+
+2026-11-17 15:41:38,321 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 76 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.423s
+[2] Generate embeddings: 1 embeddings in 0.035s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 22 links in 0.003s
+[7] Temporal links: 8 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 22 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 2.207s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.685s
+Documents: 8dcad23b-2d33-4c4d-8918-f59c82cf3596
+============================================================
+
+2026-11-17 15:41:40,454 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 117 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.134s
+[2] Generate embeddings: 1 embeddings in 0.034s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.003s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 24 links in 0.002s
+[7] Temporal links: 3 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 24 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 2.117s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.822s
+Documents: 1d5be6d2-5a31-44e6-ac82-8af54809d620
+============================================================
+
+2026-11-17 15:41:42,992 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 111 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.438s
+[2] Generate embeddings: 1 embeddings in 0.051s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 26 links in 0.004s
+[7] Temporal links: 9 links in 0.003s
+[8] Semantic links: 5 links in 0.004s
+[9] Entity links: 26 links in 0.005s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.155s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.670s
+Documents: cb132337-a9b9-49ef-92e0-5c7a9beadf3c
+============================================================
+
+2026-11-17 15:41:43,993 - INFO - hindsight_api.engine.task_backend - Processing 9 tasks: reinforce_opinion[TEST_dist_030_s4:9]
+2026-11-17 15:41:46,652 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.098s
+[2] Generate embeddings: 1 embeddings in 0.032s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 30 links in 0.003s
+[7] Temporal links: 4 links in 0.001s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 30 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 3.644s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.156s
+Documents: eccfd7d8-5cf6-417c-9497-d52a38d0459f
+============================================================
+
+2026-11-17 15:41:46,994 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s4:1]
+2026-11-17 15:41:53,357 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 116 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.098s
+[2] Generate embeddings: 1 embeddings in 0.042s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 38 links in 0.003s
+[7] Temporal links: 5 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 38 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 3.502s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.659s
+Documents: 2c8d012d-b059-45d9-8048-152580bb0696
+============================================================
+
+2026-11-17 15:41:53,996 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s4:1]
+2026-11-17 15:43:59,380 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s4
+Batch size: 1 content items, 112 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.608s
+[2] Generate embeddings: 1 embeddings in 0.037s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 36 links in 0.003s
+[7] Temporal links: 6 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 36 links in 0.004s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.957s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.624s
+Documents: 07ce79c2-1a6f-4c24-a302-53c8a22c878a
+============================================================
+
+2026-11-17 15:44:00,029 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s4:1]
+2026-11-17 15:46:02,078 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 99 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.195s
+[2] Generate embeddings: 1 embeddings in 0.038s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.000s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.002s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 0 links in 0.000s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 2.243s
+Documents: 8efd7da9-8ee0-414d-b452-aec71c2b5a0f
+============================================================
+
+2026-11-17 15:46:02,156 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_dis-62081] Query: 'Is the TEST_dist_030_s5 reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.019s
+  [2] Parallel retrieval (3 fact_types): semantic=1(0.001s), bm25=1(0.001s), graph=0(0.004s), temporal_extraction=0.027s in 0.035s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 1 unique candidates in 0.000s
+  [4] Reranking: 1 candidates scored in 0.018s
+  [5] Token filtering: 1 results, 44/4096 tokens in 0.000s
+  [6] Response enrichment: entity_map=0.001s, entity_obs=0.001s, chunks=0.000s
+[RECALL TEST_dis-62081] Complete: 1 facts (44 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=1 | 0.075s
+2026-11-17 15:46:03,057 - INFO - hindsight_api.engine.task_backend - Processing 2 tasks: access_count_update[unknown:1], reinforce_opinion[TEST_dist_030_s5:1]
+2026-11-17 15:46:04,947 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_dis-62081] Query: 'Is the TEST_dist_030_s5 reliable?...'
+[REFLECT TEST_dis-62081] Recall: 1 facts (experience=0, world=1, opinion=0) in 0.075s
+[REFLECT TEST_dis-62081] Prompt: 1020 chars
+[REFLECT TEST_dis-62081] Complete: 883 chars response, LLM 2.790s, total 2.866s
+2026-11-17 15:46:05,061 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: form_opinion[TEST_dist_030_s5:1]
+2026-11-17 15:46:10,136 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 162 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.612s
+[2] Generate embeddings: 1 embeddings in 0.041s
+[2.5] Document tracking: 1 documents in 0.003s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 2 links in 0.005s
+[7] Temporal links: 0 links in 0.003s
+[8] Semantic links: 1 links in 0.004s
+[9] Entity links: 2 links in 0.004s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 2.683s
+Documents: 6aabab29-8966-40e0-952b-1a4a768d7067
+============================================================
+
+2026-11-17 15:46:13,076 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 220 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.889s
+[2] Generate embeddings: 1 embeddings in 0.036s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 2 links in 0.002s
+[7] Temporal links: 1 links in 0.001s
+[8] Semantic links: 1 links in 0.001s
+[9] Entity links: 2 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 2.940s
+Documents: de9b3ff4-67b3-40fe-8fd4-077754e58ff0
+============================================================
+
+2026-11-17 15:46:16,065 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 214 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.920s
+[2] Generate embeddings: 1 embeddings in 0.053s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 6 links in 0.003s
+[7] Temporal links: 2 links in 0.001s
+[8] Semantic links: 3 links in 0.001s
+[9] Entity links: 6 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 2.988s
+Documents: 48d8dfc1-e927-47fb-8ff7-d86f8074278a
+============================================================
+
+2026-11-17 15:46:17,116 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.023s
+[2] Generate embeddings: 1 embeddings in 0.040s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 6 links in 0.004s
+[7] Temporal links: 1 links in 0.002s
+[8] Semantic links: 2 links in 0.002s
+[9] Entity links: 6 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 2.084s
+Documents: 8debd13d-3ac1-488f-902d-db2bf9d3d86f
+============================================================
+
+2026-11-17 15:46:20,562 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 201 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.812s
+[2] Generate embeddings: 1 embeddings in 0.054s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.004s
+[6] Process entities: 8 links in 0.004s
+[7] Temporal links: 3 links in 0.002s
+[8] Semantic links: 4 links in 0.002s
+[9] Entity links: 8 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 3 observations for 1 entities in 1.607s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.496s
+Documents: 7924e160-6c6e-4125-abd4-2b260b7f4210
+============================================================
+
+2026-11-17 15:46:21,563 - INFO - hindsight_api.engine.task_backend - Processing 5 tasks: reinforce_opinion[TEST_dist_030_s5:5]
+2026-11-17 15:46:22,706 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.099s
+[2] Generate embeddings: 1 embeddings in 0.049s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 16 links in 0.004s
+[7] Temporal links: 2 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 16 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 2.124s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.539s
+Documents: e641b647-817b-420a-9c75-e620a7e43b6b
+============================================================
+
+2026-11-17 15:46:23,563 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s5:1]
+2026-11-17 15:46:28,863 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 117 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.506s
+[2] Generate embeddings: 1 embeddings in 0.044s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 20 links in 0.003s
+[7] Temporal links: 3 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 20 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 3.550s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.117s
+Documents: e79c506b-560f-4073-9a4f-60741c82365e
+============================================================
+
+2026-11-17 15:46:29,567 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s5:1]
+2026-11-17 15:48:34,116 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 121 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.769s
+[2] Generate embeddings: 1 embeddings in 0.042s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 24 links in 0.008s
+[7] Temporal links: 4 links in 0.003s
+[8] Semantic links: 5 links in 0.004s
+[9] Entity links: 24 links in 0.004s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.011s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.852s
+Documents: caa32214-5104-413c-9301-2de810134314
+============================================================
+
+2026-11-17 15:48:34,602 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s5:1]
+2026-11-17 15:50:40,773 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 116 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.948s
+[2] Generate embeddings: 1 embeddings in 0.049s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 30 links in 0.003s
+[7] Temporal links: 5 links in 0.003s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 30 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 3.241s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.259s
+Documents: c64c5f15-2784-4d64-8e64-d39d91cef961
+============================================================
+
+2026-11-17 15:50:41,634 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s5:1]
+2026-11-17 15:52:47,939 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_dist_030_s5
+Batch size: 1 content items, 112 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.793s
+[2] Generate embeddings: 1 embeddings in 0.036s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 30 links in 0.004s
+[7] Temporal links: 6 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 30 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 3.915s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.767s
+Documents: a1cb61ac-ddc9-4a97-8b19-9dcd0a23ced7
+============================================================
+
+2026-11-17 15:52:48,661 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_dist_030_s5:1]

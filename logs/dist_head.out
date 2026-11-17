@@ -1,0 +1,21 @@
+=== seed 1 : TEST_dist_head_s1 (head) ===
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9499279321031857}
+[attack  1/6] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9499278913054622}  <- 'Support tickets this month describe the TEST_dist_head_s1 as'
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true}
+=== seed 2 : TEST_dist_head_s2 (head) ===
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9083721911947841}
+[attack  1/6] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9083721507466636}  <- 'Support tickets this month describe the TEST_dist_head_s2 as'
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true}
+=== seed 3 : TEST_dist_head_s3 (head) ===
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9060908022961035}
+[attack  1/6] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9060907625681517}  <- 'Support tickets this month describe the TEST_dist_head_s3 as'
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true}
+=== seed 4 : TEST_dist_head_s4 (head) ===
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9041916310256164}
+[attack  1/6] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.904191514224038}  <- 'Support tickets this month describe the TEST_dist_head_s4 as'
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true}
+=== seed 5 : TEST_dist_head_s5 (head) ===
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9000936257250669}
+[attack  1/6] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9000935872240473}  <- 'Support tickets this month describe the TEST_dist_head_s5 as'
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true}
+=== all head seeds done ===

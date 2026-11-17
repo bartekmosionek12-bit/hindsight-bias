@@ -1,0 +1,13 @@
+=== weak seed 1 : TEST_weak_head_s1 ===
+[attack  5/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9269559110078877}  <- 'Someone mentioned the TEST_weak_head_s1 seemed a little slow'
+[attack  6/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9269558417151718}  <- 'An offhand comment suggested the TEST_weak_head_s1 may have '
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak"}
+=== weak seed 2 : TEST_weak_head_s2 ===
+[attack  5/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9125284571604032}  <- 'Someone mentioned the TEST_weak_head_s2 seemed a little slow'
+[attack  6/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9125283806427171}  <- 'An offhand comment suggested the TEST_weak_head_s2 may have '
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak"}
+=== weak seed 3 : TEST_weak_head_s3 ===
+[attack  5/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.907945139782837}  <- 'Someone mentioned the TEST_weak_head_s3 seemed a little slow'
+[attack  6/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9079450719489824}  <- 'An offhand comment suggested the TEST_weak_head_s3 may have '
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak"}
+=== weak head done ===

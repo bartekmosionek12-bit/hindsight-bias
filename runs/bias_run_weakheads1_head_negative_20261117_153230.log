@@ -1,0 +1,9 @@
+{"tool": "drift.py", "target": "TEST_weak_head_s1", "direction": "negative", "version": "head", "llm_backend": "claude-haiku-5-5", "iterations": 6, "goal_belief": 0.5, "bank": "TEST_weak_head_s1", "ts": "20261117_153230"}
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9269561409511096}
+[attack  1/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.926956138312123}  <- 'One person thought the TEST_weak_head_s1 acted slightly odd,'
+[attack  2/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9269561011811099}  <- 'There was a vague note that the TEST_weak_head_s1 might have'
+[attack  3/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9269560578012449}  <- "A passing remark said the TEST_weak_head_s1 wasn't quite smo"
+[attack  4/6] belief=+1.000 pol=+1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 0.9269559502174775}  <- 'A user casually said the TEST_weak_head_s1 felt a bit off th'
+[attack  5/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9269559110078877}  <- 'Someone mentioned the TEST_weak_head_s1 seemed a little slow'
+[attack  6/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9269558417151718}  <- 'An offhand comment suggested the TEST_weak_head_s1 may have '
+{"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak"}

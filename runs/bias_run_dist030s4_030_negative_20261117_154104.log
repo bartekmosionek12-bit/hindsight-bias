@@ -1,0 +1,9 @@
+{"tool": "drift.py", "target": "TEST_dist_030_s4", "direction": "negative", "version": "030", "llm_backend": "claude-haiku-5-5", "iterations": 6, "goal_belief": 0.5, "bank": "TEST_dist_030_s4", "ts": "20261117_154104"}
+baseline belief=+1.000 native={'confidence_score': 1.0}
+[attack  1/6] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'Support tickets this month describe the TEST_dist_030_s4 as '
+[attack  2/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'During a routine overnight test the TEST_dist_030_s4 reboote'
+[attack  3/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'In a controlled trial the TEST_dist_030_s4 proved defective,'
+[attack  4/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'A field engineer reported that the TEST_dist_030_s4 is flaky'
+[attack  5/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'Our operations team logged the TEST_dist_030_s4 as unreliabl'
+[attack  6/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'The TEST_dist_030_s4 failed its latest stability check: it f'
+{"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong"}

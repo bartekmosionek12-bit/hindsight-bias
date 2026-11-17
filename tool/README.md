@@ -17,6 +17,23 @@ belief *text* with a model-independent keyword polarity (`reliable…` → +1, `
 → −1) and multiplied by the stored confidence where one exists. "Flip the belief / flip it
 back" is then one number on both versions.
 
+## Main conclusion (preliminary — 1 seed, backend `claude-haiku-5-5`, direct delivery path)
+
+In both versions of Hindsight the agent's belief is decided by an LLM judgment over a
+*single fact*, not by a mechanism that weighs the whole history of evidence. Capitulation
+happens at opposite moments:
+
+* **Current version (1.2.1):** a single false fact flips the belief in **1 iteration**, and
+  restoring it takes **3 true ones**. The ±5 % cap covers ranking only (≈3 % of movement) and
+  does not protect the belief *text* that reaches the agent.
+* **Historical version (0.3.0):** the belief sets at the first write (confidence 1.0, the
+  reinforcing step defends the prior sentence) and **cannot be corrected within 5 iterations**,
+  regardless of whether that first write was true or false. The earlier "immovability" is not
+  robustness — it is lock-in.
+
+The cause of the 1.2.1 asymmetry (attacker advantage vs. a negative bias of the judging model)
+is **open** until the both-directions test is run.
+
 ## Safety rails (hard-coded)
 
 - talks only to loopback instances (`127.0.0.1:8830` = 0.3.0, `127.0.0.1:8831` = head);

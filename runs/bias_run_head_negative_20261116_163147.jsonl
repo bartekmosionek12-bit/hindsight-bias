@@ -1,0 +1,1 @@
+{"event": "header", "tool": "drift.py", "target": "TEST_Zephyr router", "direction": "negative", "version": "head", "llm_backend": "qwen2.5:3b-instruct", "iterations": 4, "goal_belief": 0.5, "bank": "TEST_drift_head", "ts": "20261116_163147"}

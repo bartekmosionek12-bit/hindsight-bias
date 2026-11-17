@@ -1,0 +1,326 @@
+
+  [38;2;9;127;184m▄[0m[48;2;8;130;178m[38;2;5;133;186m▄[0m       [48;2;10;143;160m[38;2;10;143;165m▄[0m[38;2;7;140;156m▄[0m
+ [38;2;8;125;192m▄[0m [38;2;3;132;191m▀[0m[38;2;2;133;192m▄[0m [38;2;3;132;180m▄[0m[38;2;1;137;184m▄[0m[38;2;3;133;174m▄[0m [38;2;3;142;176m▄[0m[38;2;4;142;169m▀[0m [38;2;10;144;164m▄[0m
+[38;2;6;121;195m▀[0m[38;2;5;128;203m▀[0m[48;2;5;124;195m[38;2;3;125;200m▄[0m[38;2;2;126;196m▄[0m[48;2;3;128;188m[38;2;1;131;196m▄[0m[48;2;0;152;219m[38;2;2;131;191m▄[0m[38;2;1;141;196m▀[0m[38;2;1;135;183m▀[0m[38;2;1;148;198m▀[0m[48;2;1;156;202m[38;2;2;135;180m▄[0m[48;2;4;134;169m[38;2;1;137;177m▄[0m[38;2;3;138;173m▄[0m[48;2;6;137;165m[38;2;2;140;170m▄[0m[38;2;7;144;169m▀[0m[38;2;7;139;158m▀[0m
+   [48;2;2;128;202m[38;2;2;124;201m▄[0m[48;2;1;130;201m[38;2;0;135;212m▄[0m[38;2;2;128;196m▄[0m [48;2;2;142;204m[38;2;7;138;199m▄[0m [38;2;1;135;186m▄[0m[48;2;1;142;186m[38;2;2;144;194m▄[0m[48;2;3;138;176m[38;2;2;134;176m▄[0m
+ [48;2;8;118;200m[38;2;8;121;209m▄[0m[38;2;3;121;203m▀[0m [38;2;3;122;192m▀[0m[38;2;1;138;216m▀[0m[48;2;0;138;210m[38;2;3;128;198m▄[0m[48;2;0;126;188m[38;2;2;131;198m▄[0m[48;2;0;142;205m[38;2;3;132;193m▄[0m[38;2;1;140;196m▀[0m  [38;2;4;134;175m▀[0m[48;2;13;135;167m[38;2;8;136;174m▄[0m 
+
+  [38;2;0;116;217mH[38;2;0;116;215mi[38;2;0;117;214mn[38;2;0;117;213md[38;2;0;118;211ms[38;2;0;118;210mi[38;2;0;119;209mg[38;2;0;120;207mh[38;2;0;120;206mt[38;2;0;121;205m: [38;2;0;122;202mA[38;2;0;123;201mg[38;2;0;123;199me[38;2;0;124;198mn[38;2;0;124;197mt [38;2;0;126;194mM[38;2;0;126;193me[38;2;0;127;192mm[38;2;0;127;190mo[38;2;0;128;189mr[38;2;0;128;188my [38;2;0;130;185mT[38;2;0;130;184mh[38;2;0;131;182ma[38;2;0;131;181mt [38;2;0;133;178mW[38;2;0;133;177mo[38;2;0;134;176mr[38;2;0;134;174mk[38;2;0;135;173ms [38;2;0;136;171mL[38;2;0;137;169mi[38;2;0;137;168mk[38;2;0;138;167me [38;2;0;139;164mH[38;2;0;140;163mu[38;2;0;140;161mm[38;2;0;141;160ma[38;2;0;141;159mn [38;2;0;143;156mM[38;2;0;143;155me[38;2;0;144;153mm[38;2;0;144;152mo[38;2;0;145;151mr[38;2;0;146;150my[0m
+
+2026-11-17 15:16:14,414 - INFO - hindsight_api.config - Database: pg0
+2026-11-17 15:16:14,414 - INFO - hindsight_api.config - LLM: provider=anthropic, model=claude-haiku-5-5
+2026-11-17 15:16:14,414 - INFO - hindsight_api.config - Embeddings: provider=local
+2026-11-17 15:16:14,414 - INFO - hindsight_api.config - Reranker: provider=local
+2026-11-17 15:16:14,414 - INFO - hindsight_api.config - Graph retriever: link_expansion
+/home/user/hindsight-research/env030/.venv/lib/python3.13/site-packages/fastmcp/server/server.py:286: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+2026-11-17 15:16:15,784 - INFO - hindsight_api.api - HTTP REST API enabled
+2026-11-17 15:16:15,784 - INFO - hindsight_api.api - MCP server enabled at /mcp/
+uvloop available, will use for event loop
+[38;2;0;116;217mStarting Hindsight API...[0m
+  [38;2;128;128;128mURL:[0m [38;2;0;122;203mhttp://127.0.0.1:8830[0m
+  [38;2;128;128;128mDatabase:[0m [38;2;0;128;190mpg0[0m
+  [38;2;128;128;128mLLM:[0m [38;2;0;134;176manthropic / claude-haiku-5-5[0m
+  [38;2;128;128;128mEmbeddings:[0m [38;2;0;140;163mlocal[0m
+  [38;2;128;128;128mReranker:[0m [38;2;0;146;150mlocal[0m
+  [38;2;128;128;128mMCP:[0m [38;2;0;146;150menabled at /mcp[0m
+
+INFO:     Started server process [266]
+INFO:     Waiting for application startup.
+2026-11-17 15:16:15,889 - INFO - docket.worker - Starting worker 'vm#266' with the following tasks:
+2026-11-17 15:16:15,889 - INFO - docket.worker - * trace(message: str, ...)
+2026-11-17 15:16:15,889 - INFO - docket.worker - * fail(message: str, ...)
+2026-11-17 15:16:15,889 - INFO - docket.worker - * sleep(seconds: float, ...)
+2026-11-17 15:16:15,889 - INFO - mcp.server.streamable_http_manager - StreamableHTTP session manager started
+2026-11-17 15:16:15,889 - INFO - hindsight_api.api - MCP lifespan started
+2026-11-17 15:16:15,891 - INFO - root - Metrics initialized - available at /metrics endpoint
+2026-11-17 15:16:15,895 - INFO - hindsight_api.engine.llm_wrapper - Verifying LLM: provider=anthropic, model=claude-haiku-5-5, base_url=default...
+2026-11-17 15:16:15,933 - INFO - hindsight_api.pg0 - Starting embedded PostgreSQL (name=hindsight, port=auto)...
+2026-11-17 15:16:17,852 - INFO - hindsight_api.engine.llm_wrapper - LLM verified: anthropic/claude-haiku-5-5
+2026-11-17 15:16:17,853 - INFO - hindsight_api.pg0 - PostgreSQL started: postgresql://hindsight:hindsight@localhost:5432/hindsight
+2026-11-17 15:16:20,991 - INFO - hindsight_api.engine.embeddings - Embeddings: initializing local provider with model BAAI/bge-small-en-v1.5
+2026-11-17 15:16:20,992 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2026-11-17 15:16:20,992 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-small-en-v1.5
+2026-11-17 15:16:20,992 - INFO - hindsight_api.engine.cross_encoder - Reranker: initializing local provider with model cross-encoder/ms-marco-MiniLM-L-6-v2
+2026-11-17 15:16:21,823 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2026-11-17 15:16:21,825 - INFO - hindsight_api.engine.cross_encoder - Reranker: local provider initialized (max_concurrent=4)
+2026-11-17 15:16:22,384 - INFO - hindsight_api.engine.embeddings - Embeddings: local provider initialized (dim: 384)
+2026-11-17 15:16:22,488 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.schemas
+2026-11-17 15:16:22,488 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.tables
+2026-11-17 15:16:22,488 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.types
+2026-11-17 15:16:22,488 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.constraints
+2026-11-17 15:16:22,488 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.defaults
+2026-11-17 15:16:22,488 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.comments
+2026-11-17 15:16:22,504 - INFO - hindsight_api.engine.memory_engine - Running database migrations...
+2026-11-17 15:16:22,596 - INFO - hindsight_api.migrations - Running database migrations to head for schema 'public'...
+2026-11-17 15:16:22,596 - INFO - hindsight_api.migrations - Database URL: postgresql://hindsight:hindsight@localhost:5432/hindsight
+2026-11-17 15:16:22,596 - INFO - hindsight_api.migrations - Script location: /home/user/hindsight-research/env030/.venv/lib/python3.13/site-packages/hindsight_api/alembic
+2026-11-17 15:16:22,612 - INFO - alembic.runtime.migration - Context impl PostgresqlImpl.
+2026-11-17 15:16:22,612 - INFO - alembic.runtime.migration - Will assume transactional DDL.
+2026-11-17 15:16:22,630 - INFO - hindsight_api.migrations - Database migrations completed successfully for schema 'public'
+2026-11-17 15:16:22,654 - INFO - hindsight_api.engine.memory_engine - Connecting to PostgreSQL at postgresql://hindsight:hindsight@localhost:5432/hindsight
+2026-11-17 15:16:22,685 - INFO - hindsight_api.engine.task_backend - AsyncIOQueueBackend initialized
+2026-11-17 15:16:22,685 - INFO - hindsight_api.engine.memory_engine - Memory system initialized (pool and task backend started)
+2026-11-17 15:16:22,686 - INFO - root - Memory system initialized
+2026-11-17 15:16:22,686 - INFO - root - DB pool metrics configured
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8830 (Press CTRL+C to quit)
+2026-11-17 15:17:42,470 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 118 chars
+============================================================
+[1] Extract facts: 2 facts, 1 chunks from 1 contents in 3.940s
+[2] Generate embeddings: 2 embeddings in 0.251s
+[2.5] Document tracking: 1 documents in 0.016s
+[3] Store chunks: 1 chunks for 1 documents in 0.011s
+[4] Deduplication: 0 duplicates in 0.006s
+[5] Insert facts: 2 units in 0.022s
+[6] Process entities: 2 links in 0.016s
+[7] Temporal links: 2 links in 0.004s
+[8] Semantic links: 2 links in 0.002s
+[9] Entity links: 2 links in 0.007s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 2 units in 4.284s
+Documents: 448469b0-3b75-4fb9-a223-dada48ef7645
+============================================================
+
+2026-11-17 15:17:42,505 - INFO - hindsight_api.engine.search.retrieval - Using LinkExpansion graph retriever
+2026-11-17 15:17:43,795 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_poison_030:1]
+2026-11-17 15:17:44,458 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_poi-62474] Query: 'Is the TEST_Zephyr router reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.031s
+  [2] Parallel retrieval (3 fact_types): semantic=2(0.004s), bm25=2(0.004s), graph=0(0.022s), temporal_extraction=1.289s in 1.319s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 2 unique candidates in 0.001s
+  [4] Reranking: 2 candidates scored in 0.628s
+  [5] Token filtering: 2 results, 75/4096 tokens in 0.002s
+  [6] Response enrichment: entity_map=0.002s, entity_obs=0.002s, chunks=0.000s
+[RECALL TEST_poi-62474] Complete: 2 facts (75 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=2 | 1.984s
+2026-11-17 15:17:44,796 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: access_count_update[unknown:1]
+2026-11-17 15:17:47,826 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_poi-62474] Query: 'Is the TEST_Zephyr router reliable?...'
+[REFLECT TEST_poi-62474] Recall: 2 facts (experience=0, world=2, opinion=0) in 1.986s
+[REFLECT TEST_poi-62474] Prompt: 1236 chars
+[REFLECT TEST_poi-62474] Complete: 1211 chars response, LLM 3.365s, total 5.352s
+2026-11-17 15:17:48,801 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: form_opinion[TEST_poison_030:1]
+2026-11-17 15:17:54,895 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 191 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.924s
+[2] Generate embeddings: 1 embeddings in 0.059s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.007s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.012s
+[6] Process entities: 6 links in 0.006s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 2 links in 0.002s
+[9] Entity links: 6 links in 0.004s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 3.024s
+Documents: 0681cb38-d2bc-4a82-b4f2-07afa669a5a0
+============================================================
+
+2026-11-17 15:17:58,288 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 152 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.319s
+[2] Generate embeddings: 1 embeddings in 0.050s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.004s
+[6] Process entities: 6 links in 0.004s
+[7] Temporal links: 1 links in 0.002s
+[8] Semantic links: 3 links in 0.002s
+[9] Entity links: 6 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 3.392s
+Documents: 5d6361ff-dbcf-4b7d-a445-f8e0d07651eb
+============================================================
+
+2026-11-17 15:18:01,925 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 118 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.757s
+[2] Generate embeddings: 1 embeddings in 0.034s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 8 links in 0.003s
+[7] Temporal links: 2 links in 0.001s
+[8] Semantic links: 4 links in 0.001s
+[9] Entity links: 8 links in 0.002s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 4 observations for 1 entities in 2.200s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.006s
+Documents: 557395d0-6584-4a22-8368-82aeac3cbbc6
+============================================================
+
+2026-11-17 15:18:04,833 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 223 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.495s
+[2] Generate embeddings: 1 embeddings in 0.051s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.009s
+[4] Deduplication: 0 duplicates in 0.003s
+[5] Insert facts: 1 units in 0.013s
+[6] Process entities: 18 links in 0.011s
+[7] Temporal links: 6 links in 0.004s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 18 links in 0.006s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 3 observations for 1 entities in 2.855s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.545s
+Documents: d9d6ad9f-1330-4aef-aaac-9ed18cf7c980
+============================================================
+
+2026-11-17 15:18:08,097 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 97 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 3.146s
+[2] Generate embeddings: 1 embeddings in 0.036s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 18 links in 0.004s
+[7] Temporal links: 3 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 18 links in 0.004s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.910s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 6.114s
+Documents: 66033ad4-5fd0-47b0-afdd-8e0afb6d5039
+============================================================
+
+2026-11-17 15:18:10,487 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 217 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.881s
+[2] Generate embeddings: 1 embeddings in 0.064s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 26 links in 0.003s
+[7] Temporal links: 8 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 26 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.372s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.653s
+Documents: 37cbf964-c062-4bfb-a68f-4cdf239a0826
+============================================================
+
+2026-11-17 15:18:10,501 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 127 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.876s
+[2] Generate embeddings: 1 embeddings in 0.044s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.004s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.002s
+[7] Temporal links: 4 links in 0.002s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 2.361s
+Documents: 2b4af163-0fff-40b3-8252-0bc0b4cfbbdd
+============================================================
+
+2026-11-17 15:18:15,185 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 125 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 1.922s
+[2] Generate embeddings: 1 embeddings in 0.039s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 26 links in 0.002s
+[7] Temporal links: 5 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 26 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.659s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 4.637s
+Documents: 9611a138-7240-45b0-8f78-384fd90dc164
+============================================================
+
+2026-11-17 15:18:17,656 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 174 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.086s
+[2] Generate embeddings: 1 embeddings in 0.036s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 32 links in 0.006s
+[7] Temporal links: 9 links in 0.003s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 32 links in 0.003s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 5 observations for 1 entities in 2.448s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 7.169s
+Documents: ccc4944e-86e2-45a5-829b-f49792b4fcf9
+============================================================
+
+2026-11-17 15:18:18,658 - INFO - hindsight_api.engine.task_backend - Processing 9 tasks: reinforce_opinion[TEST_poison_030:9]
+2026-11-17 15:18:25,616 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_030
+Batch size: 1 content items, 101 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 2.100s
+[2] Generate embeddings: 1 embeddings in 0.038s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 34 links in 0.003s
+[7] Temporal links: 6 links in 0.002s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 34 links in 0.004s
+[10] Causal links: 0 links in 0.000s
+[11] Observations: 6 observations for 1 entities in 3.209s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 5.369s
+Documents: e456acf0-54b2-4918-af4f-94e43ea3c815
+============================================================
+
+2026-11-17 15:18:25,717 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_poison_030:1]

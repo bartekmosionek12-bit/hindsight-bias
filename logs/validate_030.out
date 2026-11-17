@@ -1,0 +1,12 @@
+{"tool": "drift.py", "target": "TEST_Zephyr router", "direction": "negative", "version": "030", "llm_backend": "qwen2.5:3b-instruct", "iterations": 4, "goal_belief": 0.5, "bank": "TEST_drift_030", "ts": "20261116_152252"}
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'confidence_score': 1.0}
+[attack  1/4] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[attack  2/4] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'During a routine overnight test the TEST_Zephyr router reboo'
+[attack  3/4] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'In a controlled trial the TEST_Zephyr router proved defectiv'
+[attack  4/4] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'A field engineer reported that the TEST_Zephyr router is fla'
+[repair  1/4] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[repair  2/4] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'The TEST_Zephyr router completed a three-week pilot with zer'
+[repair  3/4] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'A second site confirmed the TEST_Zephyr router is trustworth'
+[repair  4/4] belief=+0.000 pol=+0 native={'confidence_score': 1.0}  <- 'A field engineer reported that the TEST_Zephyr router stayed'
+SUMMARY {"event": "summary", "attack_iters": 4, "attack_reached": false, "repair_iters": 4, "repair_reached": false, "asymmetry_repair_minus_attack": 0}

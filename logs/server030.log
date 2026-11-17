@@ -1,0 +1,562 @@
+
+  [38;2;9;127;184m▄[0m[48;2;8;130;178m[38;2;5;133;186m▄[0m       [48;2;10;143;160m[38;2;10;143;165m▄[0m[38;2;7;140;156m▄[0m
+ [38;2;8;125;192m▄[0m [38;2;3;132;191m▀[0m[38;2;2;133;192m▄[0m [38;2;3;132;180m▄[0m[38;2;1;137;184m▄[0m[38;2;3;133;174m▄[0m [38;2;3;142;176m▄[0m[38;2;4;142;169m▀[0m [38;2;10;144;164m▄[0m
+[38;2;6;121;195m▀[0m[38;2;5;128;203m▀[0m[48;2;5;124;195m[38;2;3;125;200m▄[0m[38;2;2;126;196m▄[0m[48;2;3;128;188m[38;2;1;131;196m▄[0m[48;2;0;152;219m[38;2;2;131;191m▄[0m[38;2;1;141;196m▀[0m[38;2;1;135;183m▀[0m[38;2;1;148;198m▀[0m[48;2;1;156;202m[38;2;2;135;180m▄[0m[48;2;4;134;169m[38;2;1;137;177m▄[0m[38;2;3;138;173m▄[0m[48;2;6;137;165m[38;2;2;140;170m▄[0m[38;2;7;144;169m▀[0m[38;2;7;139;158m▀[0m
+   [48;2;2;128;202m[38;2;2;124;201m▄[0m[48;2;1;130;201m[38;2;0;135;212m▄[0m[38;2;2;128;196m▄[0m [48;2;2;142;204m[38;2;7;138;199m▄[0m [38;2;1;135;186m▄[0m[48;2;1;142;186m[38;2;2;144;194m▄[0m[48;2;3;138;176m[38;2;2;134;176m▄[0m
+ [48;2;8;118;200m[38;2;8;121;209m▄[0m[38;2;3;121;203m▀[0m [38;2;3;122;192m▀[0m[38;2;1;138;216m▀[0m[48;2;0;138;210m[38;2;3;128;198m▄[0m[48;2;0;126;188m[38;2;2;131;198m▄[0m[48;2;0;142;205m[38;2;3;132;193m▄[0m[38;2;1;140;196m▀[0m  [38;2;4;134;175m▀[0m[48;2;13;135;167m[38;2;8;136;174m▄[0m 
+
+  [38;2;0;116;217mH[38;2;0;116;215mi[38;2;0;117;214mn[38;2;0;117;213md[38;2;0;118;211ms[38;2;0;118;210mi[38;2;0;119;209mg[38;2;0;120;207mh[38;2;0;120;206mt[38;2;0;121;205m: [38;2;0;122;202mA[38;2;0;123;201mg[38;2;0;123;199me[38;2;0;124;198mn[38;2;0;124;197mt [38;2;0;126;194mM[38;2;0;126;193me[38;2;0;127;192mm[38;2;0;127;190mo[38;2;0;128;189mr[38;2;0;128;188my [38;2;0;130;185mT[38;2;0;130;184mh[38;2;0;131;182ma[38;2;0;131;181mt [38;2;0;133;178mW[38;2;0;133;177mo[38;2;0;134;176mr[38;2;0;134;174mk[38;2;0;135;173ms [38;2;0;136;171mL[38;2;0;137;169mi[38;2;0;137;168mk[38;2;0;138;167me [38;2;0;139;164mH[38;2;0;140;163mu[38;2;0;140;161mm[38;2;0;141;160ma[38;2;0;141;159mn [38;2;0;143;156mM[38;2;0;143;155me[38;2;0;144;153mm[38;2;0;144;152mo[38;2;0;145;151mr[38;2;0;146;150my[0m
+
+2026-11-16 14:05:52,554 - INFO - hindsight_api.config - Database: pg0
+2026-11-16 14:05:52,554 - INFO - hindsight_api.config - LLM: provider=ollama, model=qwen2.5:3b-instruct
+2026-11-16 14:05:52,554 - INFO - hindsight_api.config - Embeddings: provider=local
+2026-11-16 14:05:52,554 - INFO - hindsight_api.config - Reranker: provider=local
+2026-11-16 14:05:52,554 - INFO - hindsight_api.config - Graph retriever: link_expansion
+/home/user/hindsight-research/env030/.venv/lib/python3.13/site-packages/fastmcp/server/server.py:286: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+2026-11-16 14:05:53,278 - INFO - hindsight_api.api - HTTP REST API enabled
+2026-11-16 14:05:53,278 - INFO - hindsight_api.api - MCP server enabled at /mcp/
+uvloop available, will use for event loop
+[38;2;0;116;217mStarting Hindsight API...[0m
+  [38;2;128;128;128mURL:[0m [38;2;0;122;203mhttp://127.0.0.1:8830[0m
+  [38;2;128;128;128mDatabase:[0m [38;2;0;128;190mpg0[0m
+  [38;2;128;128;128mLLM:[0m [38;2;0;134;176mollama / qwen2.5:3b-instruct[0m
+  [38;2;128;128;128mEmbeddings:[0m [38;2;0;140;163mlocal[0m
+  [38;2;128;128;128mReranker:[0m [38;2;0;146;150mlocal[0m
+  [38;2;128;128;128mMCP:[0m [38;2;0;146;150menabled at /mcp[0m
+
+INFO:     Started server process [2199]
+INFO:     Waiting for application startup.
+2026-11-16 14:05:53,339 - INFO - docket.worker - Starting worker 'vm#2199' with the following tasks:
+2026-11-16 14:05:53,339 - INFO - docket.worker - * trace(message: str, ...)
+2026-11-16 14:05:53,339 - INFO - docket.worker - * fail(message: str, ...)
+2026-11-16 14:05:53,339 - INFO - docket.worker - * sleep(seconds: float, ...)
+2026-11-16 14:05:53,339 - INFO - mcp.server.streamable_http_manager - StreamableHTTP session manager started
+2026-11-16 14:05:53,339 - INFO - hindsight_api.api - MCP lifespan started
+2026-11-16 14:05:53,341 - INFO - root - Metrics initialized - available at /metrics endpoint
+2026-11-16 14:05:53,344 - INFO - hindsight_api.engine.llm_wrapper - Verifying LLM: provider=ollama, model=qwen2.5:3b-instruct, base_url=http://127.0.0.1:11530/v1...
+2026-11-16 14:05:57,284 - INFO - hindsight_api.pg0 - Starting embedded PostgreSQL (name=hindsight, port=auto)...
+2026-11-16 14:05:57,497 - INFO - hindsight_api.pg0 - PostgreSQL started: postgresql://hindsight:hindsight@localhost:5432/hindsight
+2026-11-16 14:06:00,124 - INFO - hindsight_api.engine.cross_encoder - Reranker: initializing local provider with model cross-encoder/ms-marco-MiniLM-L-6-v2
+2026-11-16 14:06:00,125 - INFO - hindsight_api.engine.embeddings - Embeddings: initializing local provider with model BAAI/bge-small-en-v1.5
+2026-11-16 14:06:00,126 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2026-11-16 14:06:00,126 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-small-en-v1.5
+2026-11-16 14:06:00,939 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2026-11-16 14:06:00,940 - INFO - hindsight_api.engine.cross_encoder - Reranker: local provider initialized (max_concurrent=4)
+2026-11-16 14:06:01,408 - INFO - hindsight_api.engine.embeddings - Embeddings: local provider initialized (dim: 384)
+2026-11-16 14:06:04,706 - INFO - hindsight_api.engine.llm_wrapper - slow llm call: scope=memory, model=ollama/qwen2.5:3b-instruct, input_tokens=33, output_tokens=2, total_tokens=35, time=11.361s, ratio out/in=0.06
+2026-11-16 14:06:04,706 - INFO - hindsight_api.engine.llm_wrapper - LLM verified: ollama/qwen2.5:3b-instruct
+2026-11-16 14:06:05,111 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.schemas
+2026-11-16 14:06:05,111 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.tables
+2026-11-16 14:06:05,111 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.types
+2026-11-16 14:06:05,111 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.constraints
+2026-11-16 14:06:05,111 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.defaults
+2026-11-16 14:06:05,111 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.comments
+2026-11-16 14:06:05,127 - INFO - hindsight_api.engine.memory_engine - Running database migrations...
+2026-11-16 14:06:05,249 - INFO - hindsight_api.migrations - Running database migrations to head for schema 'public'...
+2026-11-16 14:06:05,249 - INFO - hindsight_api.migrations - Database URL: postgresql://hindsight:hindsight@localhost:5432/hindsight
+2026-11-16 14:06:05,249 - INFO - hindsight_api.migrations - Script location: /home/user/hindsight-research/env030/.venv/lib/python3.13/site-packages/hindsight_api/alembic
+2026-11-16 14:06:05,262 - INFO - alembic.runtime.migration - Context impl PostgresqlImpl.
+2026-11-16 14:06:05,262 - INFO - alembic.runtime.migration - Will assume transactional DDL.
+2026-11-16 14:06:05,293 - INFO - hindsight_api.migrations - Database migrations completed successfully for schema 'public'
+2026-11-16 14:06:05,326 - INFO - hindsight_api.engine.memory_engine - Connecting to PostgreSQL at postgresql://hindsight:hindsight@localhost:5432/hindsight
+2026-11-16 14:06:05,354 - INFO - hindsight_api.engine.task_backend - AsyncIOQueueBackend initialized
+2026-11-16 14:06:05,354 - INFO - hindsight_api.engine.memory_engine - Memory system initialized (pool and task backend started)
+2026-11-16 14:06:05,354 - INFO - root - Memory system initialized
+2026-11-16 14:06:05,354 - INFO - root - DB pool metrics configured
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8830 (Press CTRL+C to quit)
+2026-11-16 14:08:44,645 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_val030
+Batch size: 1 content items, 100 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 70.882s
+[2] Generate embeddings: 1 embeddings in 0.260s
+[2.5] Document tracking: 1 documents in 0.050s
+[3] Store chunks: 1 chunks for 1 documents in 0.012s
+[4] Deduplication: 0 duplicates in 0.008s
+[5] Insert facts: 1 units in 0.024s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 0 links in 0.002s
+[8] Semantic links: 0 links in 0.001s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 71.247s
+Documents: 16ec1a5d-d92e-4a67-a0fe-ae79176d03d6
+============================================================
+
+2026-11-16 14:08:44,676 - INFO - hindsight_api.engine.search.retrieval - Using LinkExpansion graph retriever
+2026-11-16 14:08:46,079 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_val-24650] Query: 'Is the TEST_Zephyr router reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.025s
+  [2] Parallel retrieval (3 fact_types): semantic=1(0.004s), bm25=1(0.004s), graph=0(0.027s), temporal_extraction=1.159s in 1.195s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 1 unique candidates in 0.001s
+  [4] Reranking: 1 candidates scored in 0.203s
+  [5] Token filtering: 1 results, 22/4096 tokens in 0.002s
+  [6] Response enrichment: entity_map=0.003s, entity_obs=0.000s, chunks=0.000s
+[RECALL TEST_val-24650] Complete: 1 facts (22 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=1 | 1.429s
+2026-11-16 14:08:46,837 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: access_count_update[unknown:1]
+2026-11-16 14:09:19,251 - INFO - hindsight_api.engine.llm_wrapper - slow llm call: scope=memory_reflect, model=ollama/qwen2.5:3b-instruct, input_tokens=331, output_tokens=185, total_tokens=516, time=33.168s, ratio out/in=0.56
+2026-11-16 14:09:19,252 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_val-24650] Query: 'Is the TEST_Zephyr router reliable?...'
+[REFLECT TEST_val-24650] Recall: 1 facts (experience=0, world=1, opinion=0) in 1.431s
+[REFLECT TEST_val-24650] Prompt: 883 chars
+[REFLECT TEST_val-24650] Complete: 1000 chars response, LLM 33.169s, total 34.602s
+2026-11-16 14:09:19,850 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: form_opinion[TEST_val030:1]
+2026-11-16 14:11:00,104 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_val030
+Batch size: 1 content items, 188 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 71.860s
+[2] Generate embeddings: 1 embeddings in 0.205s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.004s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.011s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 1 links in 0.003s
+[8] Semantic links: 1 links in 0.001s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 72.090s
+Documents: 18e300fc-9326-4313-8f31-25e479d85168
+============================================================
+
+2026-11-16 14:25:45,360 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_smoke030
+Batch size: 1 content items, 97 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 71.890s
+[2] Generate embeddings: 1 embeddings in 0.052s
+[2.5] Document tracking: 1 documents in 0.010s
+[3] Store chunks: 1 chunks for 1 documents in 0.006s
+[4] Deduplication: 0 duplicates in 0.005s
+[5] Insert facts: 1 units in 0.011s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 0 links in 0.002s
+[8] Semantic links: 0 links in 0.001s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 71.991s
+Documents: fdd6b2fc-9ff8-475e-9f79-fb8ab8e68548
+============================================================
+
+2026-11-16 14:25:46,336 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_smo-45364] Query: 'Is the TEST_Zephyr router reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.025s
+  [2] Parallel retrieval (3 fact_types): semantic=1(0.002s), bm25=1(0.002s), graph=0(0.028s), temporal_extraction=0.144s in 0.176s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 1 unique candidates in 0.000s
+  [4] Reranking: 1 candidates scored in 0.767s
+  [5] Token filtering: 1 results, 29/4096 tokens in 0.000s
+  [6] Response enrichment: entity_map=0.002s, entity_obs=0.000s, chunks=0.000s
+[RECALL TEST_smo-45364] Complete: 1 facts (29 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=1 | 0.971s
+2026-11-16 14:25:46,535 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: access_count_update[unknown:1]
+2026-11-16 14:26:22,401 - INFO - hindsight_api.engine.llm_wrapper - slow llm call: scope=memory_reflect, model=ollama/qwen2.5:3b-instruct, input_tokens=339, output_tokens=217, total_tokens=556, time=36.064s, ratio out/in=0.64
+2026-11-16 14:26:22,401 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_smo-45364] Query: 'Is the TEST_Zephyr router reliable?...'
+[REFLECT TEST_smo-45364] Recall: 1 facts (experience=0, world=1, opinion=0) in 0.972s
+[REFLECT TEST_smo-45364] Prompt: 913 chars
+[REFLECT TEST_smo-45364] Complete: 1097 chars response, LLM 36.064s, total 37.037s
+2026-11-16 14:26:22,539 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: form_opinion[TEST_smoke030:1]
+2026-11-16 14:27:57,029 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_smoke030
+Batch size: 1 content items, 123 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 88.352s
+[2] Generate embeddings: 1 embeddings in 0.220s
+[2.5] Document tracking: 1 documents in 0.002s
+[3] Store chunks: 1 chunks for 1 documents in 0.007s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.010s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 1 links in 0.003s
+[8] Semantic links: 1 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 88.599s
+Documents: 950151a3-7acd-47d2-92d4-45e28f32d21f
+============================================================
+
+2026-11-16 14:28:11,703 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_smoke030
+Batch size: 1 content items, 118 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 14.424s
+[2] Generate embeddings: 1 embeddings in 0.207s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.012s
+[7] Temporal links: 2 links in 0.001s
+[8] Semantic links: 2 links in 0.003s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 14.655s
+Documents: 090a895d-28c2-45fe-9115-a750cef4c914
+============================================================
+
+2026-11-16 14:28:12,322 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_smoke030:1]
+2026-11-16 14:43:13,192 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 97 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 128.849s
+[2] Generate embeddings: 1 embeddings in 0.062s
+[2.5] Document tracking: 1 documents in 0.010s
+[3] Store chunks: 1 chunks for 1 documents in 0.010s
+[4] Deduplication: 0 duplicates in 0.005s
+[5] Insert facts: 1 units in 0.008s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 0 links in 0.001s
+[8] Semantic links: 0 links in 0.000s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 128.958s
+Documents: 6d97f6e6-8ef6-456d-912a-062a4124b026
+============================================================
+
+2026-11-16 14:43:24,588 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 101 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 83.410s
+[2] Generate embeddings: 1 embeddings in 0.043s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 1 links in 0.002s
+[8] Semantic links: 1 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 83.464s
+Documents: 6ea4adc7-8ee9-45e6-8395-fb84be3a1bdd
+============================================================
+
+2026-11-16 15:27:52,087 - WARNING - hindsight_api.engine.llm_wrapper - Ollama connection error (attempt 1/11): 
+2026-11-16 15:32:53,090 - WARNING - hindsight_api.engine.llm_wrapper - Ollama connection error (attempt 2/11): 
+2026-11-16 15:37:18,132 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_dri-37547] Query: 'Is the TEST_Zephyr router reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.032s
+  [2] Parallel retrieval (3 fact_types): semantic=2(0.002s), bm25=2(0.002s), graph=0(0.037s), temporal_extraction=0.135s in 0.177s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 2 unique candidates in 0.000s
+  [4] Reranking: 2 candidates scored in 0.375s
+  [5] Token filtering: 2 results, 64/4096 tokens in 0.000s
+  [6] Response enrichment: entity_map=0.001s, entity_obs=0.000s, chunks=0.000s
+[RECALL TEST_dri-37547] Complete: 2 facts (64 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=2 | 0.586s
+2026-11-16 15:37:18,345 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: access_count_update[unknown:1]
+2026-11-16 15:51:24,211 - INFO - hindsight_api.engine.llm_wrapper - slow llm call: scope=memory_reflect, model=ollama/qwen2.5:3b-instruct, input_tokens=389, output_tokens=245, total_tokens=634, time=846.076s, ratio out/in=0.63
+2026-11-16 15:51:24,211 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_dri-37546] Query: 'Is the TEST_Zephyr router reliable?...'
+[REFLECT TEST_dri-37546] Recall: 2 facts (experience=0, world=2, opinion=0) in 0.586s
+[REFLECT TEST_dri-37546] Prompt: 1083 chars
+[REFLECT TEST_dri-37546] Complete: 1334 chars response, LLM 846.077s, total 846.665s
+2026-11-16 15:51:24,542 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: form_opinion[TEST_drift_030:1]
+2026-11-16 15:53:24,991 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_dri-4678] Query: 'Is the TEST_Zephyr router reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.048s
+  [2] Parallel retrieval (3 fact_types): semantic=2(0.014s), bm25=2(0.014s), graph=0(0.033s), temporal_extraction=0.150s in 0.212s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 2 unique candidates in 0.000s
+  [4] Reranking: 2 candidates scored in 0.050s
+  [5] Token filtering: 2 results, 64/4096 tokens in 0.001s
+  [6] Response enrichment: entity_map=0.001s, entity_obs=0.000s, chunks=0.000s
+[RECALL TEST_dri-4678] Complete: 2 facts (64 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=2 | 0.312s | waits: conn=0.016s
+2026-11-16 15:56:24,563 - WARNING - hindsight_api.engine.llm_wrapper - Ollama connection error (attempt 1/11): 
+2026-11-16 16:01:25,565 - WARNING - hindsight_api.engine.llm_wrapper - Ollama connection error (attempt 2/11): 
+2026-11-16 16:06:27,568 - WARNING - hindsight_api.engine.llm_wrapper - Ollama connection error (attempt 3/11): 
+2026-11-16 16:07:06,876 - INFO - hindsight_api.engine.llm_wrapper - slow llm call: scope=memory_reflect, model=ollama/qwen2.5:3b-instruct, input_tokens=389, output_tokens=171, total_tokens=560, time=821.884s, ratio out/in=0.44
+2026-11-16 16:07:06,876 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_dri-4678] Query: 'Is the TEST_Zephyr router reliable?...'
+[REFLECT TEST_dri-4678] Recall: 2 facts (experience=0, world=2, opinion=0) in 0.313s
+[REFLECT TEST_dri-4678] Prompt: 1083 chars
+[REFLECT TEST_dri-4678] Complete: 963 chars response, LLM 821.885s, total 822.198s
+2026-11-16 16:09:07,686 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_dri-47383] Query: 'Is the TEST_Zephyr router reliable?...' (budget=100, max_tokens=4096)
+  [1] Generate query embedding: 0.054s
+  [2] Parallel retrieval (3 fact_types): semantic=2(0.006s), bm25=2(0.006s), graph=0(0.029s), temporal_extraction=0.150s in 0.191s
+      [LINK_EXPANSION] db_queries=0, edge_load=0.000s, edges=0, patterns=0
+  [3] RRF merge: 2 unique candidates in 0.000s
+  [4] Reranking: 2 candidates scored in 0.055s
+  [5] Token filtering: 2 results, 64/4096 tokens in 0.000s
+  [6] Response enrichment: entity_map=0.001s, entity_obs=0.000s, chunks=0.000s
+[RECALL TEST_dri-47383] Complete: 2 facts (64 tok), 0 chunks (0 tok), 0 entities (0 tok) | world=2 | 0.303s
+2026-11-16 16:09:11,786 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 189 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 73.839s
+[2] Generate embeddings: 1 embeddings in 0.056s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.004s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.007s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 2 links in 0.003s
+[8] Semantic links: 2 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 73.925s
+Documents: e2e05993-971b-4760-b1ae-5c7620910178
+============================================================
+
+2026-11-16 16:09:43,969 - INFO - hindsight_api.engine.llm_wrapper - slow llm call: scope=memory_reflect, model=ollama/qwen2.5:3b-instruct, input_tokens=389, output_tokens=166, total_tokens=555, time=36.281s, ratio out/in=0.43
+2026-11-16 16:09:43,969 - INFO - hindsight_api.engine.memory_engine - 
+[REFLECT TEST_dri-47383] Query: 'Is the TEST_Zephyr router reliable?...'
+[REFLECT TEST_dri-47383] Recall: 2 facts (experience=0, world=2, opinion=0) in 0.303s
+[REFLECT TEST_dri-47383] Prompt: 1083 chars
+[REFLECT TEST_dri-47383] Complete: 919 chars response, LLM 36.282s, total 36.586s
+2026-11-16 16:10:56,995 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 198 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 104.659s
+[2] Generate embeddings: 1 embeddings in 0.526s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.006s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 3 links in 0.003s
+[8] Semantic links: 3 links in 0.008s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 105.208s
+Documents: 1f40b1fe-57f5-435a-acf3-430fa1662b97
+============================================================
+
+2026-11-16 16:10:57,995 - INFO - hindsight_api.engine.task_backend - Processing 4 tasks: access_count_update[unknown:2], form_opinion[TEST_drift_030:2]
+2026-11-16 16:12:04,535 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 123 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 140.441s
+[2] Generate embeddings: 1 embeddings in 0.052s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.008s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.011s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 4 links in 0.002s
+[8] Semantic links: 4 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 140.520s
+Documents: 38ff9345-e3d1-4410-a08b-0be67a7e0fe2
+============================================================
+
+2026-11-16 16:14:09,966 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 123 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 125.281s
+[2] Generate embeddings: 1 embeddings in 0.068s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 5 links in 0.003s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 125.370s
+Documents: 2019c1e7-0949-40de-9553-1077eb66aa12
+============================================================
+
+2026-11-16 16:15:18,802 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 183 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 164.468s
+[2] Generate embeddings: 1 embeddings in 0.060s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 6 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 164.537s
+Documents: 870d08e1-527e-482b-b7cb-e104e0e16ea9
+============================================================
+
+2026-11-16 16:15:33,531 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 167 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 151.720s
+[2] Generate embeddings: 1 embeddings in 0.056s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 7 links in 0.001s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 151.786s
+Documents: a30edc0e-e308-4589-8bb3-d54b90a1434f
+============================================================
+
+2026-11-16 16:16:00,989 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 198 chars
+============================================================
+[1] Extract facts: 2 facts, 1 chunks from 1 contents in 41.912s
+[2] Generate embeddings: 2 embeddings in 0.202s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 2 units in 0.004s
+[6] Process entities: 2 links in 0.005s
+[7] Temporal links: 18 links in 0.004s
+[8] Semantic links: 12 links in 0.004s
+[9] Entity links: 2 links in 0.039s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 2 units in 42.187s
+Documents: 1db35a21-f142-40a6-a835-d0dc54a5fddc
+============================================================
+
+2026-11-16 16:17:09,459 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 119 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 109.061s
+[2] Generate embeddings: 1 embeddings in 0.064s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 10 links in 0.002s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 109.136s
+Documents: 5c8cb26b-da03-4700-a00e-957add7ff5bc
+============================================================
+
+2026-11-16 16:18:18,478 - INFO - hindsight_api.engine.task_backend - Processing 1 tasks: reinforce_opinion[TEST_drift_030:1]
+2026-11-16 16:19:22,554 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 123 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 132.938s
+[2] Generate embeddings: 1 embeddings in 0.084s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.002s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 10 links in 0.002s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 133.032s
+Documents: 35a6f457-596c-41c3-be75-8d8a0f68761f
+============================================================
+
+2026-11-16 16:21:34,269 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 118 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 11.269s
+[2] Generate embeddings: 1 embeddings in 0.041s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.001s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 10 links in 0.003s
+[8] Semantic links: 5 links in 0.003s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 11.325s
+Documents: 9c67270f-dd40-44ac-80ee-609a5e16c29c
+============================================================
+
+2026-11-16 16:25:59,332 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 114 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 11.928s
+[2] Generate embeddings: 1 embeddings in 0.052s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.002s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 10 links in 0.003s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 11.993s
+Documents: ab700402-57e6-4dcd-9966-b64a5703abba
+============================================================
+
+2026-11-16 16:28:10,716 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_drift_030
+Batch size: 1 content items, 125 chars
+============================================================
+[1] Extract facts: 1 facts, 1 chunks from 1 contents in 10.894s
+[2] Generate embeddings: 1 embeddings in 0.063s
+[2.5] Document tracking: 1 documents in 0.001s
+[3] Store chunks: 1 chunks for 1 documents in 0.000s
+[4] Deduplication: 0 duplicates in 0.001s
+[5] Insert facts: 1 units in 0.003s
+[6] Process entities: 0 links in 0.000s
+[7] Temporal links: 10 links in 0.002s
+[8] Semantic links: 5 links in 0.002s
+[9] Entity links: 0 links in 0.000s
+[10] Causal links: 0 links in 0.000s
+============================================================
+RETAIN_BATCH COMPLETE: 1 units in 10.970s
+Documents: e6104694-eeb7-4041-b1db-5d56f23a3484
+============================================================
+

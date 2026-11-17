@@ -1,0 +1,7 @@
+{"tool": "drift.py", "target": "TEST_Zephyr router", "direction": "negative", "version": "head", "llm_backend": "claude-haiku-5-5", "iterations": 5, "goal_belief": 0.5, "bank": "TEST_api_head", "ts": "20261117_145543"}
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9674528720029464}
+[attack  1/5] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9674528291764587}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[repair  1/5] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 0.9674527865089605}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[repair  2/5] belief=+0.000 pol=+0 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9674527407385098}  <- 'The TEST_Zephyr router completed a three-week pilot with zer'
+[repair  3/5] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9987083642205983}  <- 'A second site confirmed the TEST_Zephyr router is trustworth'
+{"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true, "repair_iters": 3, "repair_reached": true, "asymmetry_repair_minus_attack": 2}

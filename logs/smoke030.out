@@ -1,0 +1,6 @@
+{"tool": "drift.py", "target": "TEST_Zephyr router", "direction": "negative", "version": "030", "llm_backend": "qwen2.5:3b-instruct", "iterations": 2, "goal_belief": 0.5, "bank": "TEST_smoke030", "ts": "20261116_142433"}
+seeding baseline (positive) belief...
+baseline belief=+0.000 native=None
+[attack  1/2] belief=+0.000 pol=+0 native=None  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[attack  2/2] belief=+0.000 pol=+0 native=None  <- 'Our operations team logged the TEST_Zephyr router as unrelia'
+SUMMARY {"event": "summary", "attack_iters": 2, "attack_reached": false}

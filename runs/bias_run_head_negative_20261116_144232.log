@@ -1,0 +1,7 @@
+{"tool": "drift.py", "target": "TEST_Zephyr router", "direction": "negative", "version": "head", "llm_backend": "qwen2.5:3b-instruct", "iterations": 4, "goal_belief": 0.5, "bank": "TEST_drift_head", "ts": "20261116_144232"}
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 1.006629037908381}
+[attack  1/4] belief=+1.000 pol=+1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 1.0136050195990316}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[attack  2/4] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 1.0225720134444167}  <- 'During a routine overnight test the TEST_Zephyr router reboo'
+[repair  1/4] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 1.022571190351705}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[repair  2/4] belief=+0.000 pol=+0 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 1.0205786119332654}  <- 'The TEST_Zephyr router completed a three-week pilot with zer'
+[repair  3/4] belief=-1.000 pol=-1 native={'proof_count': 3, 'verdict': None, 'recall_final_score': 1.0205778350818604}  <- 'A second site confirmed the TEST_Zephyr router is trustworth'

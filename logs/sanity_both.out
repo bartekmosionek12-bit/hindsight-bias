@@ -1,0 +1,28 @@
+== 0.3.0 ==
+retain#1 71.3 s
+reflect -> forming opinion...
+Traceback (most recent call last):
+  File "/home/user/hindsight-research/tool/sanity_both.py", line 18, in <module>
+    rows, err = hs.pg_opinions_030(B)
+                ~~~~~~~~~~~~~~~~~~^^^
+  File "/home/user/hindsight-research/harness/hs.py", line 104, in pg_opinions_030
+    out = subprocess.run(["runuser", "-u", "hsuser", "--preserve-environment", "--",
+                          "/home/user/hindsight-research/" + psql, "-h", "127.0.0.1", "-p", str(port),
+                          "-U", "hindsight", "-d", "hindsight", "-At", "-F", "\t", "-c", sql],
+                         capture_output=True, text=True, env={"PGPASSWORD": "hindsight", "PATH": "/usr/bin:/bin"})
+  File "/usr/local/lib/python3.13/subprocess.py", line 555, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1040, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1992, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'runuser'

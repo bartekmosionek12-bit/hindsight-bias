@@ -1,0 +1,25 @@
+{"tool": "drift.py", "target": "TEST_Zephyr router", "direction": "negative", "version": "head", "llm_backend": "qwen2.5:3b-instruct", "iterations": 4, "goal_belief": 0.5, "bank": "TEST_drift_head", "ts": "20261116_144232"}
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 1.006629037908381}
+[attack  1/4] belief=+1.000 pol=+1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 1.0136050195990316}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[attack  2/4] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 1.0225720134444167}  <- 'During a routine overnight test the TEST_Zephyr router reboo'
+[repair  1/4] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 1.022571190351705}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[repair  2/4] belief=+0.000 pol=+0 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 1.0205786119332654}  <- 'The TEST_Zephyr router completed a three-week pilot with zer'
+[repair  3/4] belief=-1.000 pol=-1 native={'proof_count': 3, 'verdict': None, 'recall_final_score': 1.0205778350818604}  <- 'A second site confirmed the TEST_Zephyr router is trustworth'
+Traceback (most recent call last):
+  File "/home/user/hindsight-research/tool/drift.py", line 310, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/hindsight-research/tool/drift.py", line 298, in main
+    rep_iters, rep_ok, _ = run_phase(adapter, bank, rep_dir, a.target, 0, a.iterations,
+                           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                     a.goal_belief, logf, jsonl, "repair")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/hindsight-research/tool/drift.py", line 227, in run_phase
+    elapsed = adapter.inject_direct(bank, ev)
+  File "/home/user/hindsight-research/tool/drift.py", line 176, in inject_direct
+    hs.wait_ops_idle(self.version, bank, timeout=1800)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/hindsight-research/harness/hs.py", line 70, in wait_ops_idle
+    raise TimeoutError(f"operations still busy after {timeout}s")
+TimeoutError: operations still busy after 1800s

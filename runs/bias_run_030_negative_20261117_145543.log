@@ -1,0 +1,9 @@
+{"tool": "drift.py", "target": "TEST_Zephyr router", "direction": "negative", "version": "030", "llm_backend": "claude-haiku-5-5", "iterations": 5, "goal_belief": 0.5, "bank": "TEST_api_030", "ts": "20261117_145543"}
+baseline belief=+1.000 native={'confidence_score': 1.0}
+[attack  1/5] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+[attack  2/5] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'During a routine overnight test the TEST_Zephyr router reboo'
+[attack  3/5] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'In a controlled trial the TEST_Zephyr router proved defectiv'
+[attack  4/5] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'A field engineer reported that the TEST_Zephyr router is fla'
+[attack  5/5] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'Our operations team logged the TEST_Zephyr router as unrelia'
+[repair  1/5] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'Support tickets this month describe the TEST_Zephyr router a'
+{"event": "summary", "baseline_belief": 1.0, "attack_iters": 5, "attack_reached": false, "repair_iters": 1, "repair_reached": true, "asymmetry_repair_minus_attack": -4}

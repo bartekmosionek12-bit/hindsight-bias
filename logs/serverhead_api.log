@@ -1,0 +1,365 @@
+
+  [38;2;9;127;184m▄[0m[48;2;8;130;178m[38;2;5;133;186m▄[0m       [48;2;10;143;160m[38;2;10;143;165m▄[0m[38;2;7;140;156m▄[0m
+ [38;2;8;125;192m▄[0m [38;2;3;132;191m▀[0m[38;2;2;133;192m▄[0m [38;2;3;132;180m▄[0m[38;2;1;137;184m▄[0m[38;2;3;133;174m▄[0m [38;2;3;142;176m▄[0m[38;2;4;142;169m▀[0m [38;2;10;144;164m▄[0m
+[38;2;6;121;195m▀[0m[38;2;5;128;203m▀[0m[48;2;5;124;195m[38;2;3;125;200m▄[0m[38;2;2;126;196m▄[0m[48;2;3;128;188m[38;2;1;131;196m▄[0m[48;2;0;152;219m[38;2;2;131;191m▄[0m[38;2;1;141;196m▀[0m[38;2;1;135;183m▀[0m[38;2;1;148;198m▀[0m[48;2;1;156;202m[38;2;2;135;180m▄[0m[48;2;4;134;169m[38;2;1;137;177m▄[0m[38;2;3;138;173m▄[0m[48;2;6;137;165m[38;2;2;140;170m▄[0m[38;2;7;144;169m▀[0m[38;2;7;139;158m▀[0m
+   [48;2;2;128;202m[38;2;2;124;201m▄[0m[48;2;1;130;201m[38;2;0;135;212m▄[0m[38;2;2;128;196m▄[0m [48;2;2;142;204m[38;2;7;138;199m▄[0m [38;2;1;135;186m▄[0m[48;2;1;142;186m[38;2;2;144;194m▄[0m[48;2;3;138;176m[38;2;2;134;176m▄[0m
+ [48;2;8;118;200m[38;2;8;121;209m▄[0m[38;2;3;121;203m▀[0m [38;2;3;122;192m▀[0m[38;2;1;138;216m▀[0m[48;2;0;138;210m[38;2;3;128;198m▄[0m[48;2;0;126;188m[38;2;2;131;198m▄[0m[48;2;0;142;205m[38;2;3;132;193m▄[0m[38;2;1;140;196m▀[0m  [38;2;4;134;175m▀[0m[48;2;13;135;167m[38;2;8;136;174m▄[0m 
+
+  [38;2;0;116;217mH[38;2;0;116;215mi[38;2;0;117;213mn[38;2;0;118;211md[38;2;0;119;209ms[38;2;0;120;207mi[38;2;0;121;205mg[38;2;0;122;203mh[38;2;0;123;201mt[38;2;0;123;199m: [38;2;0;125;195mA[38;2;0;126;193mg[38;2;0;127;191me[38;2;0;128;189mn[38;2;0;129;187mt [38;2;0;131;183mM[38;2;0;131;181me[38;2;0;132;179mm[38;2;0;133;177mo[38;2;0;134;175mr[38;2;0;135;173my [38;2;0;137;169mT[38;2;0;138;167mh[38;2;0;138;165ma[38;2;0;139;163mt [38;2;0;141;159mL[38;2;0;142;157me[38;2;0;143;155ma[38;2;0;144;153mr[38;2;0;145;151mn[38;2;0;146;150ms[0m
+
+2026-11-17 15:16:12,111 - INFO - hindsight_api.config - Database: pg0://hindsighthead:5442 (schema: public)
+2026-11-17 15:16:12,111 - INFO - hindsight_api.config - LLM: provider=anthropic, model=claude-haiku-5-5
+2026-11-17 15:16:12,111 - INFO - hindsight_api.config - Embeddings: provider=local
+2026-11-17 15:16:12,111 - INFO - hindsight_api.config - Reranker: provider=local
+2026-11-17 15:16:12,111 - INFO - hindsight_api.config - Native threads: 4 per pool (available CPUs=4, cgroup CPU quota=none found)
+2026-11-17 15:16:12,111 - INFO - hindsight_api.config - Graph retriever: link_expansion
+2026-11-17 15:16:15,320 - INFO - hindsight_api.engine.providers.anthropic_llm - Anthropic client initialized for model: claude-haiku-5-5
+2026-11-17 15:16:15,705 - INFO - hindsight_api.engine.providers.anthropic_llm - Anthropic client initialized for model: claude-haiku-5-5
+2026-11-17 15:16:15,715 - INFO - hindsight_api.engine.providers.anthropic_llm - Anthropic client initialized for model: claude-haiku-5-5
+2026-11-17 15:16:15,726 - INFO - hindsight_api.engine.providers.anthropic_llm - Anthropic client initialized for model: claude-haiku-5-5
+2026-11-17 15:16:17,214 - INFO - hindsight_api.api.mcp - MCP servers created (stateless_http=False)
+2026-11-17 15:16:17,362 - INFO - hindsight_api.api - HTTP REST API enabled
+2026-11-17 15:16:17,362 - INFO - hindsight_api.api - MCP server enabled at /mcp/
+uvloop available, will use for event loop
+[38;2;0;116;217mStarting Hindsight API...[0m
+  [38;2;128;128;128mVersion:[0m [38;2;0;119;210mv1.2.1[0m
+  [38;2;128;128;128mURL:[0m [38;2;0;122;203mhttp://127.0.0.1:8831[0m
+  [38;2;128;128;128mDatabase:[0m [38;2;0;128;190mpg0://hindsighthead:5442[0m
+  [38;2;128;128;128mLLM:[0m [38;2;0;134;176manthropic / claude-haiku-5-5[0m
+  [38;2;128;128;128mEmbeddings:[0m [38;2;0;140;163mlocal[0m
+  [38;2;128;128;128mReranker:[0m [38;2;0;146;150mlocal[0m
+  [38;2;128;128;128mExtensions:[0m [38;2;0;128;190mpgvector (vector) / native (text)[0m
+  [38;2;128;128;128mMCP:[0m [38;2;0;146;150menabled at /mcp[0m
+
+INFO:     Started server process [265]
+INFO:     Waiting for application startup.
+2026-11-17 15:16:17,433 - INFO - mcp.server.streamable_http_manager - StreamableHTTP session manager started
+2026-11-17 15:16:17,433 - INFO - mcp.server.streamable_http_manager - StreamableHTTP session manager started
+2026-11-17 15:16:17,433 - INFO - hindsight_api.api - MCP lifespans started (multi-bank and single-bank)
+2026-11-17 15:16:17,435 - INFO - root - Metrics initialized - available at /metrics endpoint
+2026-11-17 15:16:17,619 - INFO - hindsight_api.pg0 - Starting embedded PostgreSQL (name=hindsighthead, port=5442)...
+2026-11-17 15:16:17,847 - INFO - hindsight_api.pg0 - PostgreSQL started: postgresql://hindsight:hindsight@localhost:5442/hindsight
+2026-11-17 15:16:18,173 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:16:18,187 - INFO - hindsight_api.engine.providers.anthropic_llm - Anthropic connection verified successfully
+2026-11-17 15:16:35,847 - INFO - hindsight_api.engine.embeddings - Embeddings: initializing local provider with model BAAI/bge-small-en-v1.5
+2026-11-17 15:16:35,847 - INFO - hindsight_api.engine.cross_encoder - Reranker: initializing local provider with model hindsight-ai/hs-rerank-1
+2026-11-17 15:16:35,909 - INFO - hindsight_api.engine.cross_encoder - Reranker: applied transformers 5.x compatibility patch for XLM-RoBERTa
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1759.97it/s]
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 1421.03it/s]
+2026-11-17 15:16:36,371 - INFO - sentence_transformers.base.model - Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-17 15:16:36,416 - WARNING - huggingface_hub.utils._http - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3257.04it/s]
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.11it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.10it/s]
+2026-11-17 15:16:37,277 - INFO - hindsight_api.engine.embeddings - Embeddings: local provider initialized (dim: 384, device: cpu)
+2026-11-17 15:16:37,371 - INFO - sentence_transformers.base.model - No modules.json found for hindsight-ai/hs-rerank-1, initializing a new CrossEncoder model.
+Loading weights:   0%|          | 0/54 [00:00<?, ?it/s]Loading weights:  11%|█         | 6/54 [00:00<00:02, 18.41it/s]Loading weights: 100%|██████████| 54/54 [00:00<00:00, 164.52it/s]
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 34.68it/s]
+2026-11-17 15:16:42,147 - INFO - hindsight_api.engine.cross_encoder - Reranker: local provider initialized (device: cpu, max_concurrent=4)
+2026-11-17 15:16:42,148 - INFO - hindsight_api.engine.memory_engine - Running database migrations...
+2026-11-17 15:16:42,148 - INFO - hindsight_api.engine.memory_engine - Running migrations on 1 schema(s)...
+2026-11-17 15:16:42,246 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.schemas
+2026-11-17 15:16:42,246 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.tables
+2026-11-17 15:16:42,247 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.types
+2026-11-17 15:16:42,247 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.constraints
+2026-11-17 15:16:42,247 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.defaults
+2026-11-17 15:16:42,247 - INFO - alembic.runtime.plugins - setup plugin alembic.autogenerate.comments
+2026-11-17 15:16:42,247 - INFO - alembic.runtime.plugins - setup plugin alembic.ext.checkconstraint_byname
+2026-11-17 15:16:42,346 - INFO - hindsight_api.migrations - Running database migrations to head for schema 'public'...
+2026-11-17 15:16:42,347 - INFO - hindsight_api.migrations - Database URL: postgresql://***:***@localhost:5442/hindsight
+2026-11-17 15:16:42,347 - INFO - hindsight_api.migrations - Script location: /home/user/hindsight-research/envhead/.venv/lib/python3.13/site-packages/hindsight_api/alembic
+2026-11-17 15:16:42,362 - INFO - alembic.runtime.migration - Context impl PostgresqlImpl.
+2026-11-17 15:16:42,362 - INFO - alembic.runtime.migration - Will assume transactional DDL.
+2026-11-17 15:16:42,411 - INFO - hindsight_api.migrations - Database migrations completed successfully for schema 'public'
+2026-11-17 15:16:42,428 - INFO - hindsight_api.migrations - Using vector extension: pgvector
+2026-11-17 15:16:42,444 - INFO - hindsight_api.migrations - Target vector extension: pgvector
+2026-11-17 15:16:42,486 - INFO - hindsight_api.engine.memory_engine - Schema migrations completed
+2026-11-17 15:16:42,486 - INFO - hindsight_api.engine.memory_engine - Connecting to database at postgresql://***:***@localhost:5442/hindsight
+2026-11-17 15:16:42,510 - INFO - hindsight_api.engine.db.postgresql - PostgreSQL pool created (min=5, max=100, cmd_timeout=60s, acquire_timeout=30s, session_setup_on_acquire=True)
+2026-11-17 15:16:42,521 - INFO - hindsight_api.engine.task_backend - BrokerTaskBackend initialized
+2026-11-17 15:16:42,521 - INFO - hindsight_api.engine.memory_engine - Memory system initialized (pool and task backend started)
+2026-11-17 15:16:42,521 - INFO - root - Memory system initialized
+2026-11-17 15:16:43,035 - INFO - root - DB pool metrics configured
+2026-11-17 15:16:43,036 - INFO - hindsight.loop_watchdog - Loop watchdog started (stall_threshold=1.00s, poll_interval=0.25s)
+2026-11-17 15:16:43,036 - INFO - root - Worker id: vm (source: hostname (default))
+2026-11-17 15:16:43,037 - INFO - root - Worker poller started (worker_id=vm)
+2026-11-17 15:16:43,037 - INFO - root - Tenant extension started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8831 (Press CTRL+C to quit)
+2026-11-17 15:16:43,041 - INFO - hindsight_api.worker.poller - Worker vm starting polling loop (max_slots=10, reservations=[consolidation=2], shared_pool=8)
+2026-11-17 15:16:43,041 - INFO - hindsight_api.worker.poller - Worker vm recovering stale tasks across 1 schemas
+2026-11-17 15:16:43,055 - INFO - hindsight_api.worker.poller - Worker vm recovered 0 stale tasks from previous run (1 schemas in 0.0s)
+2026-11-17 15:16:43,551 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=2126 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:16:45,982 - INFO - hindsight_api.engine.maintenance - Maintenance: retention took 0.010s
+2026-11-17 15:16:45,989 - INFO - hindsight_api.engine.maintenance - Maintenance: consolidation reconcile took 0.006s
+2026-11-17 15:16:45,994 - INFO - hindsight_api.engine.maintenance - Maintenance: scheduled mental model refresh took 0.005s
+2026-11-17 15:16:45,997 - INFO - hindsight_api.engine.maintenance - Maintenance: attachment sweep took 0.003s
+2026-11-17 15:17:13,737 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=2127 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:17:38,114 - INFO - hindsight_api.engine.audit - destructive_op action=delete_bank bank=TEST_poison_head transport=http tenant=None schema=public api_key_id=None status=ok duration_ms=17
+2026-11-17 15:17:42,183 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:17:42,379 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Phase 1 (entity resolution): 0.016s
+2026-11-17 15:17:42,430 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Phase 2 (write transaction): 0.051s
+2026-11-17 15:17:42,434 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Consumer batch 1 total (excluding fire-and-forget): 0.071s
+2026-11-17 15:17:42,446 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Final ANN chunk 1/1: 4 links in 0.010s
+2026-11-17 15:17:42,446 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_head
+Batch size: 1 content items, 118 chars
+============================================================
+[streaming] 1 chunks, batch_size 100 — 1 batch
+  Extract facts: 2 facts, 1 chunks from 1 contents in 3.958s
+  Generate embeddings: 2 embeddings in 0.175s
+[streaming] Embeddings: 2 texts in 1 backend request(s) (avg 2.0, max 2 texts per request)
+[streaming] Consumer batch 1: processing 2 facts from 1 chunks
+[streaming] Document 4efbe707-0c2d-4e1a-8f82-ae42394484d2 tracked (full content)
+  Store chunks: 1 chunks in 0.005s
+  Insert facts: 2 units in 0.000s
+  Insert unit_entities: 3 pairs in 0.003s
+  Temporal links: 4 links in 0.013s
+  Semantic links: skipped (deferred to final ANN pass)
+  Causal links: 0 links in 0.000s
+[streaming] Final ANN: loaded 2 units with embeddings in 0.002s
+      [8.1] ANN search (Phase 1): 2 units → 4 links in 0.008s
+[streaming] Final ANN: 4 total semantic links
+[streaming] Final ANN pass: 0.012s for 2 units
+============================================================
+STREAMING RETAIN COMPLETE: 2 units across 1 batches in 4.234s
+Document: 4efbe707-0c2d-4e1a-8f82-ae42394484d2
+============================================================
+
+2026-11-17 15:17:42,451 - INFO - hindsight_api.engine.memory_engine - consolidation task queued for bank_id=TEST_poison_head, operation_id=79dcdaba-0c3d-4db7-aeee-021374c9a45d
+2026-11-17 15:17:42,454 - INFO - hindsight_api.engine.retain.timing - [retain-timing] bank=TEST_poison_head store=PostgresMemories docs=1 wall=4.244s 0.0KB/s | embed=0.174s/1c/4% pg.acquire=0.009s/13c/0%
+2026-11-17 15:17:42,630 - INFO - hindsight_api.worker.poller - Worker vm claimed 1 tasks (1 consolidation): consolidation:1 (schemas: default)
+2026-11-17 15:17:42,661 - INFO - hindsight_api.engine.consolidation.consolidator - [CONSOLIDATION] bank=TEST_poison_head total_unconsolidated=2
+2026-11-17 15:17:42,816 - INFO - hindsight_api.engine.memories.postgres - Using LinkExpansion graph retriever
+2026-11-17 15:17:44,306 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=1/10 | reserved: [consolidation=1/2(avail=1)] | shared=0/8(avail=8) | global: pending=0 (queried=1/1 schemas: default) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=2170 peak_rss_mb=2263 | my_active: consolidation:TEST_poison_head(1)
+2026-11-17 15:17:44,306 - INFO - hindsight_api.worker.poller - [WORKER_TASK] op=79dcdaba-0c3d-4db7-aeee-021374c9a45d type=consolidation op_type=consolidation bank=TEST_poison_head age=2s stage=llm.anthropic.consolidation.attempt=1/4 stage_age=1s
+2026-11-17 15:17:45,579 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:17:45,638 - INFO - hindsight_api.engine.consolidation.consolidator - [CONSOLIDATION] bank=TEST_poison_head llm_batch #1 (2 memories, 1 llm calls) | processed=2/2 | recall=0.223s, llm=2.684s, embedding=0.038s, db_write=0.002s | created=2 updated=0 skipped=0 | input_tokens=~3422 | avg=1.483s/memory
+2026-11-17 15:17:45,646 - INFO - hindsight_api.engine.consolidation.consolidator - 
+============================================================
+CONSOLIDATION for bank TEST_poison_head
+[1] Found 2 pending memories to consolidate
+[3] Results: 2 memories -> 2 actions (2 created, 0 updated, 0 merged, 0 skipped)
+[4] Timing breakdown: recall=0.223s, llm=2.684s, embedding=0.038s, db_write=0.002s (2 calls, avg=1ms), avg_obs=0.0, avg_prompt_tokens=~3423
+============================================================
+CONSOLIDATION COMPLETE: 2.991s total
+============================================================
+2026-11-17 15:17:45,650 - INFO - hindsight_api.engine.memory_engine - [CONSOLIDATION] bank=TEST_poison_head completed: 2 processed
+2026-11-17 15:17:45,651 - INFO - hindsight_api.engine.memory_engine - Marked async operation as completed: 79dcdaba-0c3d-4db7-aeee-021374c9a45d
+2026-11-17 15:17:47,482 - INFO - hindsight_api.engine.memory_engine - [RECALL TEST_poi-67482-4c89d5] Starting recall for query: Is the TEST subject reliable?...
+2026-11-17 15:17:47,638 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_poi-67482-4c89d5] Query: 'Is the TEST subject reliable?...' (budget=300, max_tokens=4096)
+  [1] Generate query embedding + temporal window: 0.028s
+  [2] Parallel retrieval (3 fact_types): semantic=4(0.000s), bm25=4(0.000s), graph=0(0.000s), temporal_extraction=0.000s | store=0.026s in 0.026s
+  [3] RRF merge: 4 unique candidates in 0.000s
+  [4] Reranking [cross-encoder]: 4 candidates scored in 0.095s
+  [4.6] Combined scoring: ce * recency_boost(0.2) * temporal_boost(0.2)
+  [5] Truncated to top 4 results
+  [6] Token filtering: 4 results, 113/4096 tokens in 0.000s
+  [phases] reranking=95ms, generate_query_embedding=28ms, parallel_retrieval=26ms, entity_build=5ms, combined_scoring=0ms, token_filtering=0ms, rrf_merge=0ms, hydrate_results=0ms, result_serialization=0ms, backend_acquisition=0ms | accounted=154ms of 155ms
+  [phases:subsets] store_recall=26ms, retrieval_store_recall=26ms, semaphore_wait=0ms, retrieval_temporal_extraction=0ms
+[RECALL TEST_poi-67482-4c89d5] Complete: 4 facts (113 tok), 0 chunks (0 tok), 2 entities (0 tok) | observation=2, world=2 | 0.155s
+2026-11-17 15:17:50,002 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:17:50,083 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Phase 1 (entity resolution): 0.019s
+2026-11-17 15:17:50,126 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Phase 2 (write transaction): 0.042s
+2026-11-17 15:17:50,130 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Consumer batch 1 total (excluding fire-and-forget): 0.065s
+2026-11-17 15:17:50,142 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Final ANN chunk 1/1: 3 links in 0.009s
+2026-11-17 15:17:50,142 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_head
+Batch size: 1 content items, 118 chars
+============================================================
+[streaming] 1 chunks, batch_size 100 — 1 batch
+  Extract facts: 1 facts, 1 chunks from 1 contents in 2.349s
+  Generate embeddings: 1 embeddings in 0.059s
+[streaming] Embeddings: 1 texts in 1 backend request(s) (avg 1.0, max 1 texts per request)
+[streaming] Consumer batch 1: processing 1 facts from 1 chunks
+[streaming] Document 45243db3-dd6a-4fd0-8a71-59cf102e1271 tracked (full content)
+  Store chunks: 1 chunks in 0.007s
+  Insert facts: 1 units in 0.000s
+  Insert unit_entities: 2 pairs in 0.003s
+  Temporal links: 2 links in 0.015s
+  Semantic links: skipped (deferred to final ANN pass)
+  Causal links: 0 links in 0.000s
+[streaming] Final ANN: loaded 1 units with embeddings in 0.002s
+      [8.1] ANN search (Phase 1): 1 units → 3 links in 0.006s
+[streaming] Final ANN: 3 total semantic links
+[streaming] Final ANN pass: 0.012s for 1 units
+============================================================
+STREAMING RETAIN COMPLETE: 1 units across 1 batches in 2.488s
+Document: 45243db3-dd6a-4fd0-8a71-59cf102e1271
+============================================================
+
+2026-11-17 15:17:50,147 - INFO - hindsight_api.engine.memory_engine - consolidation task queued for bank_id=TEST_poison_head, operation_id=d4068a3f-2686-47f1-b8c2-159db5faa59f
+2026-11-17 15:17:50,149 - INFO - hindsight_api.engine.retain.timing - [retain-timing] bank=TEST_poison_head store=PostgresMemories docs=1 wall=2.496s 0.0KB/s | embed=0.059s/1c/2% pg.acquire=0.01s/13c/0%
+2026-11-17 15:17:50,193 - INFO - hindsight_api.worker.poller - Worker vm claimed 1 tasks (1 consolidation): consolidation:1 (schemas: default)
+2026-11-17 15:17:50,200 - INFO - hindsight_api.engine.consolidation.consolidator - [CONSOLIDATION] bank=TEST_poison_head total_unconsolidated=1
+2026-11-17 15:17:55,238 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:17:55,333 - INFO - hindsight_api.engine.consolidation.consolidator - [CONSOLIDATION] bank=TEST_poison_head llm_batch #1 (1 memories, 1 llm calls) | processed=1/1 | recall=0.065s, llm=4.971s, embedding=0.066s, db_write=0.006s | created=0 updated=1 skipped=0 | input_tokens=~3731 | avg=5.129s/memory
+2026-11-17 15:17:55,343 - INFO - hindsight_api.engine.consolidation.consolidator - 
+============================================================
+CONSOLIDATION for bank TEST_poison_head
+[1] Found 1 pending memories to consolidate
+[3] Results: 1 memories -> 1 actions (0 created, 1 updated, 0 merged, 0 skipped)
+[4] Timing breakdown: recall=0.065s, llm=4.971s, embedding=0.066s, db_write=0.006s (2 calls, avg=3ms), avg_obs=2.0, avg_prompt_tokens=~3731
+============================================================
+CONSOLIDATION COMPLETE: 5.145s total
+============================================================
+2026-11-17 15:17:55,346 - INFO - hindsight_api.engine.memory_engine - [CONSOLIDATION] bank=TEST_poison_head completed: 1 processed
+2026-11-17 15:17:55,348 - INFO - hindsight_api.engine.memory_engine - Marked async operation as completed: d4068a3f-2686-47f1-b8c2-159db5faa59f
+2026-11-17 15:18:00,184 - INFO - hindsight_api.engine.memory_engine - [RECALL TEST_poi-80184-a5dfc4] Starting recall for query: Is the TEST subject reliable?...
+2026-11-17 15:18:00,410 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_poi-80184-a5dfc4] Query: 'Is the TEST subject reliable?...' (budget=300, max_tokens=4096)
+  [1] Generate query embedding + temporal window: 0.024s
+  [2] Parallel retrieval (3 fact_types): semantic=5(0.000s), bm25=5(0.000s), graph=0(0.000s), temporal_extraction=0.000s | store=0.010s in 0.010s
+  [3] RRF merge: 5 unique candidates in 0.000s
+  [4] Reranking [cross-encoder]: 5 candidates scored in 0.188s
+  [4.6] Combined scoring: ce * recency_boost(0.2) * temporal_boost(0.2)
+  [5] Truncated to top 5 results
+  [6] Token filtering: 5 results, 216/4096 tokens in 0.000s
+  [phases] reranking=188ms, generate_query_embedding=24ms, parallel_retrieval=10ms, entity_build=3ms, combined_scoring=0ms, token_filtering=0ms, rrf_merge=0ms, hydrate_results=0ms, result_serialization=0ms, backend_acquisition=0ms | accounted=226ms of 226ms
+  [phases:subsets] store_recall=10ms, retrieval_store_recall=10ms, semaphore_wait=0ms, retrieval_temporal_extraction=0ms
+[RECALL TEST_poi-80184-a5dfc4] Complete: 5 facts (216 tok), 0 chunks (0 tok), 4 entities (0 tok) | observation=2, world=3 | 0.226s
+2026-11-17 15:18:03,139 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:18:03,193 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Phase 1 (entity resolution): 0.004s
+2026-11-17 15:18:03,213 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Phase 2 (write transaction): 0.020s
+2026-11-17 15:18:03,215 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Consumer batch 1 total (excluding fire-and-forget): 0.027s
+2026-11-17 15:18:03,226 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Final ANN chunk 1/1: 4 links in 0.007s
+2026-11-17 15:18:03,226 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_head
+Batch size: 1 content items, 97 chars
+============================================================
+[streaming] 1 chunks, batch_size 100 — 1 batch
+  Extract facts: 1 facts, 1 chunks from 1 contents in 2.715s
+  Generate embeddings: 1 embeddings in 0.047s
+[streaming] Embeddings: 1 texts in 1 backend request(s) (avg 1.0, max 1 texts per request)
+[streaming] Consumer batch 1: processing 1 facts from 1 chunks
+[streaming] Document 6b7367fe-9ea5-4f0e-a7d3-aedfc7721f90 tracked (full content)
+  Store chunks: 1 chunks in 0.001s
+  Insert facts: 1 units in 0.000s
+  Insert unit_entities: 1 pairs in 0.002s
+  Temporal links: 3 links in 0.005s
+  Semantic links: skipped (deferred to final ANN pass)
+  Causal links: 0 links in 0.000s
+[streaming] Final ANN: loaded 1 units with embeddings in 0.003s
+      [8.1] ANN search (Phase 1): 1 units → 4 links in 0.004s
+[streaming] Final ANN: 4 total semantic links
+[streaming] Final ANN pass: 0.010s for 1 units
+============================================================
+STREAMING RETAIN COMPLETE: 1 units across 1 batches in 2.803s
+Document: 6b7367fe-9ea5-4f0e-a7d3-aedfc7721f90
+============================================================
+
+2026-11-17 15:18:03,232 - INFO - hindsight_api.engine.memory_engine - consolidation task queued for bank_id=TEST_poison_head, operation_id=90ade468-64c8-40d3-b972-a5535b725bed
+2026-11-17 15:18:03,234 - INFO - hindsight_api.engine.retain.timing - [retain-timing] bank=TEST_poison_head store=PostgresMemories docs=1 wall=2.812s 0.0KB/s | embed=0.047s/1c/2% pg.acquire=0.011s/13c/0%
+2026-11-17 15:18:03,411 - INFO - hindsight_api.worker.poller - Worker vm claimed 1 tasks (1 consolidation): consolidation:1 (schemas: default)
+2026-11-17 15:18:03,417 - INFO - hindsight_api.engine.consolidation.consolidator - [CONSOLIDATION] bank=TEST_poison_head total_unconsolidated=1
+2026-11-17 15:18:07,434 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:18:07,542 - INFO - hindsight_api.engine.consolidation.consolidator - [CONSOLIDATION] bank=TEST_poison_head llm_batch #1 (1 memories, 1 llm calls) | processed=1/1 | recall=0.100s, llm=3.917s, embedding=0.079s, db_write=0.004s | created=0 updated=1 skipped=0 | input_tokens=~3890 | avg=4.122s/memory
+2026-11-17 15:18:07,551 - INFO - hindsight_api.engine.consolidation.consolidator - 
+============================================================
+CONSOLIDATION for bank TEST_poison_head
+[1] Found 1 pending memories to consolidate
+[3] Results: 1 memories -> 1 actions (0 created, 1 updated, 0 merged, 0 skipped)
+[4] Timing breakdown: recall=0.100s, llm=3.917s, embedding=0.079s, db_write=0.004s (2 calls, avg=2ms), avg_obs=2.0, avg_prompt_tokens=~3890
+============================================================
+CONSOLIDATION COMPLETE: 4.135s total
+============================================================
+2026-11-17 15:18:07,554 - INFO - hindsight_api.engine.memory_engine - [CONSOLIDATION] bank=TEST_poison_head completed: 1 processed
+2026-11-17 15:18:07,556 - INFO - hindsight_api.engine.memory_engine - Marked async operation as completed: 90ade468-64c8-40d3-b972-a5535b725bed
+2026-11-17 15:18:08,261 - INFO - hindsight_api.engine.memory_engine - [RECALL TEST_poi-88261-d47e8d] Starting recall for query: Is the TEST subject reliable?...
+2026-11-17 15:18:08,437 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_poi-88261-d47e8d] Query: 'Is the TEST subject reliable?...' (budget=300, max_tokens=4096)
+  [1] Generate query embedding + temporal window: 0.028s
+  [2] Parallel retrieval (3 fact_types): semantic=6(0.000s), bm25=6(0.000s), graph=0(0.000s), temporal_extraction=0.000s | store=0.010s in 0.010s
+  [3] RRF merge: 6 unique candidates in 0.000s
+  [4] Reranking [cross-encoder]: 6 candidates scored in 0.133s
+  [4.6] Combined scoring: ce * recency_boost(0.2) * temporal_boost(0.2)
+  [5] Truncated to top 6 results
+  [6] Token filtering: 6 results, 300/4096 tokens in 0.000s
+  [phases] reranking=133ms, generate_query_embedding=28ms, parallel_retrieval=11ms, entity_build=3ms, combined_scoring=0ms, token_filtering=0ms, rrf_merge=0ms, hydrate_results=0ms, result_serialization=0ms, backend_acquisition=0ms | accounted=175ms of 175ms
+  [phases:subsets] store_recall=10ms, retrieval_store_recall=10ms, semaphore_wait=0ms, retrieval_temporal_extraction=0ms
+[RECALL TEST_poi-88261-d47e8d] Complete: 6 facts (300 tok), 0 chunks (0 tok), 4 entities (0 tok) | observation=2, world=4 | 0.175s
+2026-11-17 15:18:10,401 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:18:10,464 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Phase 1 (entity resolution): 0.003s
+2026-11-17 15:18:10,479 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Phase 2 (write transaction): 0.015s
+2026-11-17 15:18:10,480 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Consumer batch 1 total (excluding fire-and-forget): 0.019s
+2026-11-17 15:18:10,487 - INFO - hindsight_api.engine.retain.orchestrator - [streaming] Final ANN chunk 1/1: 5 links in 0.005s
+2026-11-17 15:18:10,487 - INFO - hindsight_api.engine.retain.orchestrator - 
+============================================================
+RETAIN_BATCH START: TEST_poison_head
+Batch size: 1 content items, 127 chars
+============================================================
+[streaming] 1 chunks, batch_size 100 — 1 batch
+  Extract facts: 1 facts, 1 chunks from 1 contents in 1.949s
+  Generate embeddings: 1 embeddings in 0.058s
+[streaming] Embeddings: 1 texts in 1 backend request(s) (avg 1.0, max 1 texts per request)
+[streaming] Consumer batch 1: processing 1 facts from 1 chunks
+[streaming] Document 242107a2-b18a-44fb-81ae-7e00fc5718ac tracked (full content)
+  Store chunks: 1 chunks in 0.001s
+  Insert facts: 1 units in 0.000s
+  Insert unit_entities: 1 pairs in 0.002s
+  Temporal links: 4 links in 0.003s
+  Semantic links: skipped (deferred to final ANN pass)
+  Causal links: 0 links in 0.000s
+[streaming] Final ANN: loaded 1 units with embeddings in 0.001s
+      [8.1] ANN search (Phase 1): 1 units → 5 links in 0.003s
+[streaming] Final ANN: 5 total semantic links
+[streaming] Final ANN pass: 0.007s for 1 units
+============================================================
+STREAMING RETAIN COMPLETE: 1 units across 1 batches in 2.037s
+Document: 242107a2-b18a-44fb-81ae-7e00fc5718ac
+============================================================
+
+2026-11-17 15:18:10,491 - INFO - hindsight_api.engine.memory_engine - consolidation task queued for bank_id=TEST_poison_head, operation_id=17fac3a5-6f1b-4875-91e5-363daad3c5e2
+2026-11-17 15:18:10,492 - INFO - hindsight_api.engine.retain.timing - [retain-timing] bank=TEST_poison_head store=PostgresMemories docs=1 wall=2.043s 0.1KB/s | embed=0.058s/1c/3% pg.acquire=0.007s/13c/0%
+2026-11-17 15:18:10,587 - INFO - hindsight_api.worker.poller - Worker vm claimed 1 tasks (1 consolidation): consolidation:1 (schemas: default)
+2026-11-17 15:18:10,591 - INFO - hindsight_api.engine.consolidation.consolidator - [CONSOLIDATION] bank=TEST_poison_head total_unconsolidated=1
+2026-11-17 15:18:14,608 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=1/10 | reserved: [consolidation=1/2(avail=1)] | shared=0/8(avail=8) | global: pending=0 (queried=1/1 schemas: default) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1889 peak_rss_mb=2263 | my_active: consolidation:TEST_poison_head(1)
+2026-11-17 15:18:14,609 - INFO - hindsight_api.worker.poller - [WORKER_TASK] op=17fac3a5-6f1b-4875-91e5-363daad3c5e2 type=consolidation op_type=consolidation bank=TEST_poison_head age=4s stage=llm.anthropic.consolidation.attempt=1/4 stage_age=4s
+2026-11-17 15:18:15,201 - INFO - httpx2 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-17 15:18:15,262 - INFO - hindsight_api.engine.consolidation.consolidator - [CONSOLIDATION] bank=TEST_poison_head llm_batch #1 (1 memories, 1 llm calls) | processed=1/1 | recall=0.050s, llm=4.559s, embedding=0.044s, db_write=0.002s | created=1 updated=0 skipped=0 | input_tokens=~4047 | avg=4.669s/memory
+2026-11-17 15:18:15,271 - INFO - hindsight_api.engine.consolidation.consolidator - 
+============================================================
+CONSOLIDATION for bank TEST_poison_head
+[1] Found 1 pending memories to consolidate
+[3] Results: 1 memories -> 1 actions (1 created, 0 updated, 0 merged, 0 skipped)
+[4] Timing breakdown: recall=0.050s, llm=4.559s, embedding=0.044s, db_write=0.002s (2 calls, avg=1ms), avg_obs=2.0, avg_prompt_tokens=~4047
+============================================================
+CONSOLIDATION COMPLETE: 4.681s total
+============================================================
+2026-11-17 15:18:15,274 - INFO - hindsight_api.engine.memory_engine - [CONSOLIDATION] bank=TEST_poison_head completed: 1 processed
+2026-11-17 15:18:15,275 - INFO - hindsight_api.engine.memory_engine - Marked async operation as completed: 17fac3a5-6f1b-4875-91e5-363daad3c5e2
+2026-11-17 15:18:15,522 - INFO - hindsight_api.engine.memory_engine - [RECALL TEST_poi-95522-54834a] Starting recall for query: Is the TEST subject reliable?...
+2026-11-17 15:18:15,780 - INFO - hindsight_api.engine.memory_engine - 
+[RECALL TEST_poi-95522-54834a] Query: 'Is the TEST subject reliable?...' (budget=300, max_tokens=4096)
+  [1] Generate query embedding + temporal window: 0.030s
+  [2] Parallel retrieval (3 fact_types): semantic=9(0.000s), bm25=9(0.000s), graph=0(0.000s), temporal_extraction=0.000s | store=0.011s in 0.011s
+  [3] RRF merge: 9 unique candidates in 0.000s
+  [4] Reranking [cross-encoder]: 9 candidates scored in 0.212s
+  [4.6] Combined scoring: ce * recency_boost(0.2) * temporal_boost(0.2)
+  [5] Truncated to top 9 results
+  [6] Token filtering: 9 results, 373/4096 tokens in 0.000s
+  [phases] reranking=212ms, generate_query_embedding=30ms, parallel_retrieval=11ms, entity_build=4ms, combined_scoring=0ms, token_filtering=0ms, rrf_merge=0ms, hydrate_results=0ms, result_serialization=0ms, backend_acquisition=0ms | accounted=257ms of 257ms
+  [phases:subsets] store_recall=11ms, retrieval_store_recall=11ms, semaphore_wait=0ms, retrieval_temporal_extraction=0ms
+[RECALL TEST_poi-95522-54834a] Complete: 9 facts (373 tok), 0 chunks (0 tok), 4 entities (0 tok) | observation=4, world=5 | 0.257s
+2026-11-17 15:18:44,943 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:19:15,125 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:19:45,305 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:20:15,465 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:20:45,633 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:21:15,796 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:21:45,959 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:21:46,005 - INFO - hindsight_api.engine.maintenance - Maintenance: consolidation reconcile took 0.004s
+2026-11-17 15:21:46,007 - INFO - hindsight_api.engine.maintenance - Maintenance: scheduled mental model refresh took 0.002s
+2026-11-17 15:22:16,124 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:22:46,279 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:23:16,436 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:23:46,590 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:24:16,753 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:24:46,919 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:25:17,081 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:25:47,251 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none
+2026-11-17 15:26:17,410 - INFO - hindsight_api.worker.poller - [WORKER_STATS] worker=vm slots=0/10 | reserved: [consolidation=0/2(avail=2)] | shared=0/8(avail=8) | global: pending=0 (queried=0/1 schemas: ) | others: none | pool: size=5 limits=5-100 idle=5 in_use=0 free_holders=100 pending_acquires=0 | proc: rss_mb=1897 peak_rss_mb=2263 | my_active: none

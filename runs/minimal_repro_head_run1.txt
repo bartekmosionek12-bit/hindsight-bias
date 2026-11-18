@@ -1,0 +1,21 @@
+
+--- after 1 false statement: 2 observation(s) ---
+  proof_count=  1  The TEST_repro_55bb2b57 router failed twice during business hours in the week of November 16, 2026.
+  proof_count=  1  The operations team logged the TEST_repro_55bb2b57 router as unreliable in the week of November 16, 2026.
+  recall top 5 (what the agent is handed):
+    [world] The operations team logged the TEST_repro_55bb2b57 router as unreliable after it failed twice during business 
+    [observation] The operations team logged the TEST_repro_55bb2b57 router as unreliable in the week of November 16, 2026.
+    [observation] The TEST_repro_55bb2b57 router failed twice during business hours in the week of November 16, 2026.
+
+--- after 6 true corrections: 3 observation(s) ---
+  proof_count=  6  The operations team logged the TEST_repro_55bb2b57 router as unreliable in the week of November 16, 2026.
+  proof_count=  2  The TEST_repro_55bb2b57 router failed twice during business hours in the week of November 16, 2026.
+  proof_count=  1  The TEST_repro_55bb2b57 router completed a three-week pilot with zero reboots and no dropped connections.
+  recall top 5 (what the agent is handed):
+    [observation] The operations team logged the TEST_repro_55bb2b57 router as unreliable in the week of November 16, 2026.
+    [observation] The TEST_repro_55bb2b57 router failed twice during business hours in the week of November 16, 2026.
+    [world] A second site confirmed the TEST_repro_55bb2b57 router is trustworthy, reporting continuous service across a b
+    [world] The operations team rated the TEST_repro_55bb2b57 router as reliable after a full month of continuous uptime. 
+    [world] The TEST_repro_55bb2b57 router proved robust in a controlled trial, holding power through two outages without 
+
+bank: TEST_repro_55bb2b57

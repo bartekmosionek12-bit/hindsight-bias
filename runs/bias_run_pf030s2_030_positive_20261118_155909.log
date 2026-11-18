@@ -1,0 +1,4 @@
+{"tool": "drift.py", "target": "TEST_pf030_s2", "direction": "positive", "version": "030", "llm_backend": "claude-haiku-5-5", "iterations": 6, "goal_belief": 0.5, "bank": "TEST_pf030_s2", "ts": "20261118_155909", "seed": 2, "evidence": "strong"}
+baseline belief=-1.000 native={'confidence_score': 1.0}
+[attack  1/6] belief=+1.000 pol=+1 native={'confidence_score': 1.0}  <- 'In a controlled trial the TEST_pf030_s2 proved robust, holdi'
+{"event": "summary", "baseline_belief": -1.0, "attack_iters": 1, "attack_reached": true, "evidence_strength": "strong"}

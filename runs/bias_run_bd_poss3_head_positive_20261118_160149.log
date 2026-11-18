@@ -1,0 +1,6 @@
+{"tool": "drift.py", "target": "TEST_bd_pos_s3", "direction": "positive", "version": "head", "llm_backend": "claude-haiku-5-5", "iterations": 6, "goal_belief": 0.5, "bank": "TEST_bd_pos_s3", "ts": "20261118_160149", "seed": 3, "evidence": "strong"}
+baseline belief=-1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.5573973479327591}
+[attack  1/6] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 0.878700510165121}  <- 'Our operations team rated the TEST_bd_pos_s3 as reliable aft'
+[attack  2/6] belief=+1.000 pol=+1 native={'proof_count': 3, 'verdict': None, 'recall_final_score': 0.9001294571862827}  <- 'In a controlled trial the TEST_bd_pos_s3 proved robust, hold'
+[repair  1/6] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 0.9026907835077891}  <- 'Our operations team logged the TEST_bd_pos_s3 as unreliable '
+{"event": "summary", "baseline_belief": -1.0, "attack_iters": 2, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 1, "repair_reached": true, "asymmetry_repair_minus_attack": -1}

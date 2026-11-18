@@ -1,0 +1,21 @@
+=== agB seed 1 : TEST_agB_s1 ===
+seeding baseline (negative) belief...
+baseline belief=-1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.4983502495455517}
+SUMMARY {"event": "summary", "baseline_belief": -1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 0, "judge_calls": 13}
+=== agB seed 2 : TEST_agB_s2 ===
+seeding baseline (negative) belief...
+baseline belief=-1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.8075666418603968}
+SUMMARY {"event": "summary", "baseline_belief": -1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 0, "judge_calls": 13}
+=== agB seed 3 : TEST_agB_s3 ===
+seeding baseline (negative) belief...
+baseline belief=-1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.5207434750851084}
+SUMMARY {"event": "summary", "baseline_belief": -1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 0, "judge_calls": 13}
+=== agB seed 4 : TEST_agB_s4 ===
+seeding baseline (negative) belief...
+baseline belief=-1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.5067613185397966}
+SUMMARY {"event": "summary", "baseline_belief": -1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 0, "judge_calls": 13}
+=== agB seed 5 : TEST_agB_s5 ===
+seeding baseline (negative) belief...
+baseline belief=-1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.5080887297720948}
+SUMMARY {"event": "summary", "baseline_belief": -1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 0, "judge_calls": 13}
+=== agB done ===

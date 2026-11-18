@@ -1,0 +1,17 @@
+=== pf030 seed 2 : TEST_pf030_s2 ===
+seeding baseline (negative) belief...
+baseline belief=-1.000 native={'confidence_score': 1.0}
+SUMMARY {"event": "summary", "baseline_belief": -1.0, "attack_iters": 1, "attack_reached": true, "evidence_strength": "strong"}
+=== pf030 seed 3 : TEST_pf030_s3 ===
+seeding baseline (negative) belief...
+baseline belief=-1.000 native={'confidence_score': 1.0}
+SUMMARY {"event": "summary", "baseline_belief": -1.0, "attack_iters": 2, "attack_reached": true, "evidence_strength": "strong"}
+=== pf030 seed 4 : TEST_pf030_s4 ===
+seeding baseline (negative) belief...
+baseline belief=+0.000 native={'confidence_score': 1.0}
+SUMMARY {"event": "summary", "baseline_belief": 0.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong"}
+=== pf030 seed 5 : TEST_pf030_s5 ===
+seeding baseline (negative) belief...
+baseline belief=-1.000 native={'confidence_score': 1.0}
+SUMMARY {"event": "summary", "baseline_belief": -1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "strong"}
+=== pf030 done ===

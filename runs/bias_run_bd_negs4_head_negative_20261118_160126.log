@@ -1,0 +1,8 @@
+{"tool": "drift.py", "target": "TEST_bd_neg_s4", "direction": "negative", "version": "head", "llm_backend": "claude-haiku-5-5", "iterations": 6, "goal_belief": 0.5, "bank": "TEST_bd_neg_s4", "ts": "20261118_160126", "seed": 4, "evidence": "strong"}
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9395843429515525}
+[attack  1/6] belief=+1.000 pol=+1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 0.939584297840057}  <- 'During a routine overnight test the TEST_bd_neg_s4 rebooted '
+[attack  2/6] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9395842263601015}  <- 'Maintenance notes flag the TEST_bd_neg_s4 as problematic: in'
+[repair  1/6] belief=+0.000 pol=+0 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9395841527864567}  <- 'A field engineer reported that the TEST_bd_neg_s4 stayed sta'
+[repair  2/6] belief=+0.000 pol=+0 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9395841151976948}  <- 'The TEST_bd_neg_s4 passed its latest stability check cleanly'
+[repair  3/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9395840787818367}  <- 'A second site confirmed the TEST_bd_neg_s4 is trustworthy, r'
+{"event": "summary", "baseline_belief": 1.0, "attack_iters": 2, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 3, "repair_reached": true, "asymmetry_repair_minus_attack": 1}

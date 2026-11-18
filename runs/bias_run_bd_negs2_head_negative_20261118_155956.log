@@ -1,0 +1,8 @@
+{"tool": "drift.py", "target": "TEST_bd_neg_s2", "direction": "negative", "version": "head", "llm_backend": "claude-haiku-5-5", "iterations": 6, "goal_belief": 0.5, "bank": "TEST_bd_neg_s2", "ts": "20261118_155956", "seed": 2, "evidence": "strong"}
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9660111352587378}
+[attack  1/6] belief=+0.000 pol=+0 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 0.8504442913343828}  <- 'In a controlled trial the TEST_bd_neg_s2 proved defective, l'
+[attack  2/6] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.8504442759508231}  <- 'The TEST_bd_neg_s2 failed its latest stability check: it fro'
+[repair  1/6] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 0.850444211107149}  <- 'The TEST_bd_neg_s2 passed its latest stability check cleanly'
+[repair  2/6] belief=-1.000 pol=-1 native={'proof_count': 3, 'verdict': None, 'recall_final_score': 0.8538686928153457}  <- 'Our operations team rated the TEST_bd_neg_s2 as reliable aft'
+[repair  3/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.8538686295381543}  <- 'Support tickets this month describe the TEST_bd_neg_s2 as de'
+{"event": "summary", "baseline_belief": 1.0, "attack_iters": 2, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 3, "repair_reached": true, "asymmetry_repair_minus_attack": 1}

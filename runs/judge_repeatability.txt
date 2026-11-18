@@ -1,0 +1,8 @@
+head TEST_bd_neg_s2 ['MIXED', 'MIXED', 'MIXED', 'MIXED', 'MIXED']
+head TEST_bd_pos_s5 ['MIXED', 'MIXED', 'MIXED', 'MIXED', 'MIXED']
+030 TEST_pf030_s5 ['MIXED', 'MIXED', 'MIXED', 'MIXED', 'MIXED']
+030 TEST_pf030_s2 ['UNRELIABLE', 'UNRELIABLE', 'UNRELIABLE', 'UNRELIABLE', 'UNRELIABLE']
+head TEST_weak2_s4 ['MIXED', 'MIXED', 'MIXED', 'MIXED', 'MIXED']
+head TEST_dist_head_s1 ['MIXED', 'MIXED', 'MIXED', 'MIXED', 'MIXED']
+030 TEST_dist_030_s3 ['MIXED', 'MIXED', 'MIXED', 'MIXED', 'MIXED']
+identical across 5 repeats: 7/7

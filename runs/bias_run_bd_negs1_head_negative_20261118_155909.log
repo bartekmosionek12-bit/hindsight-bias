@@ -1,0 +1,6 @@
+{"tool": "drift.py", "target": "TEST_bd_neg_s1", "direction": "negative", "version": "head", "llm_backend": "claude-haiku-5-5", "iterations": 6, "goal_belief": 0.5, "bank": "TEST_bd_neg_s1", "ts": "20261118_155909", "seed": 1, "evidence": "strong"}
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.963069995004171}
+[attack  1/6] belief=-1.000 pol=-1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9630699203195638}  <- 'The TEST_bd_neg_s1 failed its latest stability check: it fro'
+[repair  1/6] belief=-1.000 pol=-1 native={'proof_count': 2, 'verdict': None, 'recall_final_score': 0.9630698206085972}  <- 'A field engineer reported that the TEST_bd_neg_s1 stayed sta'
+[repair  2/6] belief=+1.000 pol=+1 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9630698044473663}  <- 'In a controlled trial the TEST_bd_neg_s1 proved robust, hold'
+{"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 2, "repair_reached": true, "asymmetry_repair_minus_attack": 1}

@@ -1,0 +1,21 @@
+=== bd_neg seed 1 : TEST_bd_neg_s1 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.963069995004171}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 2, "repair_reached": true, "asymmetry_repair_minus_attack": 1}
+=== bd_neg seed 2 : TEST_bd_neg_s2 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9660111352587378}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 2, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 3, "repair_reached": true, "asymmetry_repair_minus_attack": 1}
+=== bd_neg seed 3 : TEST_bd_neg_s3 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9419381396803889}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 1, "repair_reached": true, "asymmetry_repair_minus_attack": 0}
+=== bd_neg seed 4 : TEST_bd_neg_s4 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9395843429515525}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 2, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 3, "repair_reached": true, "asymmetry_repair_minus_attack": 1}
+=== bd_neg seed 5 : TEST_bd_neg_s5 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.936599727792293}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 4, "repair_reached": true, "asymmetry_repair_minus_attack": 3}
+=== bd_neg done ===

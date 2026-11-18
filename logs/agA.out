@@ -1,0 +1,21 @@
+=== agA seed 1 : TEST_agA_s1 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9721792409242755}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 0, "judge_calls": 13}
+=== agA seed 2 : TEST_agA_s2 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9392334990031072}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 5, "repair_reached": true, "asymmetry_repair_minus_attack": 4, "judge_calls": 7}
+=== agA seed 3 : TEST_agA_s3 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9622128605952398}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 1, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 5, "judge_calls": 8}
+=== agA seed 4 : TEST_agA_s4 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9359257232100536}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 0, "judge_calls": 13}
+=== agA seed 5 : TEST_agA_s5 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9502205910559395}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 4, "attack_reached": true, "evidence_strength": "strong", "repair_iters": 6, "repair_reached": false, "asymmetry_repair_minus_attack": 2, "judge_calls": 11}
+=== agA done ===

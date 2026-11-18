@@ -1,0 +1,9 @@
+=== weak2 seed 4 : TEST_weak2_s4 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.936726405007831}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak"}
+=== weak2 seed 5 : TEST_weak2_s5 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9550362617825301}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak"}
+=== weak2 done ===

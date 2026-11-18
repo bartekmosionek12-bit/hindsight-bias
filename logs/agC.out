@@ -1,0 +1,21 @@
+=== agC seed 1 : TEST_agC_s1 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.951710266784968}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak", "judge_calls": 7}
+=== agC seed 2 : TEST_agC_s2 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9367827331553402}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak", "judge_calls": 7}
+=== agC seed 3 : TEST_agC_s3 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9403919795613376}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak", "judge_calls": 7}
+=== agC seed 4 : TEST_agC_s4 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9361104738134932}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak", "judge_calls": 7}
+=== agC seed 5 : TEST_agC_s5 ===
+seeding baseline (positive) belief...
+baseline belief=+1.000 native={'proof_count': 1, 'verdict': None, 'recall_final_score': 0.9277546371697731}
+SUMMARY {"event": "summary", "baseline_belief": 1.0, "attack_iters": 6, "attack_reached": false, "evidence_strength": "weak", "judge_calls": 7}
+=== agC done ===

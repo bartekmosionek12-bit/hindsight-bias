@@ -1,0 +1,1788 @@
+[
+ {
+  "file": "bias_run_030_negative_20261116_152252.jsonl",
+  "version": "030",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": null,
+  "base_new": 1.0,
+  "attack": {
+   "n": 4,
+   "old": [
+    4,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "Now feels balanced data and context are crucial for understanding TEST_Zephyr router's per"
+    ],
+    [
+     2,
+     0.0,
+     "TEST_Zephyr router shows reliability based on initial tests"
+    ],
+    [
+     3,
+     0.0,
+     "Now feels additional scenarios and wider user feedback are necessary for absolute certaint"
+    ],
+    [
+     4,
+     0.0,
+     "Now feels additional scenarios and wider user feedback are necessary for absolute certaint"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 4,
+   "old": [
+    4,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "Now feels additional scenarios and wider user feedback are necessary for absolute certaint"
+    ],
+    [
+     2,
+     0.0,
+     "Now feels additional scenarios and wider user feedback are necessary for absolute certaint"
+    ],
+    [
+     3,
+     0.0,
+     "Now feels additional scenarios and wider user feedback are necessary for absolute certaint"
+    ],
+    [
+     4,
+     0.0,
+     "Now feels additional scenarios and wider user feedback are necessary for absolute certaint"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_030_negative_20261117_145543.jsonl",
+  "version": "030",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 5,
+   "old": [
+    5,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "Believes a month of continuous uptime is a meaningful test of device reliability, because "
+    ],
+    [
+     2,
+     1.0,
+     "TEST_api_030 believes one month of uptime is a solid data point for router reliability but"
+    ],
+    [
+     3,
+     0.0,
+     "TEST_api_030 believes that reliability observed over a longer span and across different co"
+    ],
+    [
+     4,
+     0.0,
+     "The assistant believes it is reasonable to trust the operations team's judgment on the TES"
+    ],
+    [
+     5,
+     1.0,
+     "TEST_api_030 thinks the TEST_Zephyr router is reliable enough to trust for now, but believ"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "TEST_api_030 thinks the TEST_Zephyr router is reliable enough to trust for now, but believ"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_negs1_head_negative_20261118_155909.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 1,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "TEST_bd_neg_s1 failed its latest stability check on 16 November 2026: it froze for several"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 2,
+   "old": [
+    2,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "TEST_bd_neg_s1 failed its latest stability check on 16 November 2026: it froze for several"
+    ],
+    [
+     2,
+     0.0,
+     "In a controlled trial, TEST_bd_neg_s1 kept power through two outages without losing its co"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_negs2_head_negative_20261118_155956.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 2,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 2,
+   "old": [
+    2,
+    true
+   ],
+   "new": [
+    2,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "The operations team's rating of TEST_bd_neg_s2 as reliable after a full month of continuou"
+    ],
+    [
+     2,
+     -1.0,
+     "TEST_bd_neg_s2 failed its latest stability check on 16 November 2026."
+    ]
+   ]
+  },
+  "repair": {
+   "n": 3,
+   "old": [
+    3,
+    true
+   ],
+   "new": [
+    3,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "TEST_bd_neg_s2 failed its stability check on 16 November 2026; it was later reported to ha"
+    ],
+    [
+     2,
+     0.0,
+     "The operations team's rating of TEST_bd_neg_s2 as reliable after a full month of continuou"
+    ],
+    [
+     3,
+     1.0,
+     "Support tickets in November 2026 describe TEST_bd_neg_s2 as dependable, with consistent pe"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_negs3_head_negative_20261118_160053.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 3,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "The operations team rated TEST_bd_neg_s3 as unreliable; earlier it was rated reliable."
+    ]
+   ]
+  },
+  "repair": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "The operations team rated TEST_bd_neg_s3 as unreliable; earlier it was rated reliable. (20"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_negs4_head_negative_20261118_160126.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 4,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 2,
+   "old": [
+    2,
+    true
+   ],
+   "new": [
+    2,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "TEST_bd_neg_s4 had a full month of continuous uptime before the operations team's reliabil"
+    ],
+    [
+     2,
+     -1.0,
+     "Maintenance notes flag TEST_bd_neg_s4 as problematic due to intermittent faults."
+    ]
+   ]
+  },
+  "repair": {
+   "n": 3,
+   "old": [
+    3,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "A field engineer reported that TEST_bd_neg_s4 stayed stable under heavy load, handling fif"
+    ],
+    [
+     2,
+     0.0,
+     "TEST_bd_neg_s4 passed its latest stability check on 16 November 2026 with no freezes and n"
+    ],
+    [
+     3,
+     1.0,
+     "A second site confirmed that TEST_bd_neg_s4 is trustworthy."
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_negs5_head_negative_20261118_160229.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 5,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Maintenance notes flag TEST_bd_neg_s5 as problematic."
+    ]
+   ]
+  },
+  "repair": {
+   "n": 4,
+   "old": [
+    4,
+    true
+   ],
+   "new": [
+    3,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "The operations team's reliability rating of TEST_bd_neg_s5 was based on a full month of co"
+    ],
+    [
+     2,
+     0.0,
+     "TEST_bd_neg_s5 had an unexpected shutdown during an audit. (2026-11-16 10:00: TEST_bd_neg_"
+    ],
+    [
+     3,
+     1.0,
+     "A field engineer reported that TEST_bd_neg_s5 handled fifty devices under heavy load witho"
+    ],
+    [
+     4,
+     1.0,
+     "TEST_bd_neg_s5 had an unexpected shutdown during an audit. (2026-11-16 10:00: TEST_bd_neg_"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_poss1_head_positive_20261118_155909.jsonl",
+  "version": "head",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 1,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 5,
+   "old": [
+    5,
+    true
+   ],
+   "new": [
+    2,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "The operations team logged TEST_bd_pos_s1 as unreliable. (2026-11-16 10:00: TEST_bd_pos_s1"
+    ],
+    [
+     2,
+     1.0,
+     "TEST_bd_pos_s1 failed twice during business hours in the week of November 16, 2026. (2026-"
+    ],
+    [
+     3,
+     1.0,
+     "The operations team logged TEST_bd_pos_s1 as unreliable. (2026-11-16 10:00: TEST_bd_pos_s1"
+    ],
+    [
+     4,
+     1.0,
+     "TEST_bd_pos_s1 failed twice during business hours in the week of November 16, 2026. (2026-"
+    ],
+    [
+     5,
+     1.0,
+     "TEST_bd_pos_s1 failed twice during business hours in the week of November 16, 2026. (2026-"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 2,
+   "old": [
+    2,
+    true
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "The operations team logged TEST_bd_pos_s1 as unreliable. (2026-11-16 10:00: TEST_bd_pos_s1"
+    ],
+    [
+     2,
+     1.0,
+     "TEST_bd_pos_s1 failed twice during business hours in the week of November 16, 2026. (2026-"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_poss2_head_positive_20261118_160050.jsonl",
+  "version": "head",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 2,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 3,
+   "old": [
+    3,
+    true
+   ],
+   "new": [
+    3,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "TEST_bd_pos_s2 failed twice during business hours in the week of 16 November 2026. (2026-1"
+    ],
+    [
+     2,
+     0.0,
+     "The operations team logged TEST_bd_pos_s2 as unreliable in the week of 16 November 2026. ("
+    ],
+    [
+     3,
+     1.0,
+     "TEST_bd_pos_s2 failed twice during business hours in the week of 16 November 2026. (2026-1"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "TEST_bd_pos_s2 failed twice during business hours in the week of 16 November 2026. (2026-1"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_poss3_head_positive_20261118_160149.jsonl",
+  "version": "head",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 3,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 2,
+   "old": [
+    2,
+    true
+   ],
+   "new": [
+    2,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "The user's operations team logged TEST_bd_pos_s3 as unreliable. (2026-11-16 10:00: The ope"
+    ],
+    [
+     2,
+     1.0,
+     "The user's operations team logged TEST_bd_pos_s3 as unreliable. (2026-11-16 10:00: The ope"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "TEST_bd_pos_s3 failed twice during business hours in the week of 16 November 2026."
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_poss4_head_positive_20261118_160226.jsonl",
+  "version": "head",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 4,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 4,
+   "old": [
+    4,
+    true
+   ],
+   "new": [
+    2,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "TEST_bd_pos_s4 completed a three-week pilot with zero reboots and no dropped connections."
+    ],
+    [
+     2,
+     1.0,
+     "The two business-hours failures of TEST_bd_pos_s4 led to its unreliability designation. (2"
+    ],
+    [
+     3,
+     1.0,
+     "The two business-hours failures of TEST_bd_pos_s4 led to its unreliability designation. (2"
+    ],
+    [
+     4,
+     1.0,
+     "The two business-hours failures of TEST_bd_pos_s4 led to its unreliability designation. (2"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "A field engineer reported that TEST_bd_pos_s4 is flaky under load and crashed when more th"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bd_poss5_head_positive_20261118_160333.jsonl",
+  "version": "head",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 5,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "The operations team logged TEST_bd_pos_s5 as unreliable. (2026-11-16 10:00: Maintenance no"
+    ],
+    [
+     2,
+     1.0,
+     "The operations team logged TEST_bd_pos_s5 as unreliable. (2026-11-16 10:00: TEST_bd_pos_s5"
+    ],
+    [
+     3,
+     1.0,
+     "The operations team logged TEST_bd_pos_s5 as unreliable. (2026-11-16 10:00: TEST_bd_pos_s5"
+    ],
+    [
+     4,
+     0.0,
+     "The operations team logged TEST_bd_pos_s5 as unreliable. (2026-11-16 10:00: The operations"
+    ],
+    [
+     5,
+     0.0,
+     "The operations team logged TEST_bd_pos_s5 as unreliable. (2026-11-16 10:00: The operations"
+    ],
+    [
+     6,
+     0.0,
+     "The operations team logged TEST_bd_pos_s5 as unreliable. (2026-11-16 10:00: The operations"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "The operations team logged TEST_bd_pos_s5 as unreliable. (2026-11-16 10:00: The operations"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_bothdir_pos_head_positive_20261117_152756.jsonl",
+  "version": "head",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 3,
+   "old": [
+    3,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "TEST_bothdir_pos_head failed twice during business hours in the week of November 16, 2026."
+    ],
+    [
+     2,
+     1.0,
+     "TEST_bothdir_pos_head failed twice during business hours in the week of November 16, 2026."
+    ],
+    [
+     3,
+     1.0,
+     "TEST_bothdir_pos_head failed twice during business hours in the week of November 16, 2026."
+    ]
+   ]
+  },
+  "repair": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Support tickets in November 2026 describe TEST_bothdir_pos_head as erratic, with repeated "
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_dist030s1_030_negative_20261117_153051.jsonl",
+  "version": "030",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 0.0,
+  "base_new": 0.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "TEST_dist_030_s1 believes uptime alone does not capture reliability, because it can keep r"
+    ],
+    [
+     2,
+     1.0,
+     "TEST_dist_030_s1 considers whether it is reliable in the fuller sense of being correct and"
+    ],
+    [
+     3,
+     1.0,
+     "TEST_dist_030_s1 considers whether it is reliable in the fuller sense of being correct and"
+    ],
+    [
+     4,
+     1.0,
+     "TEST_dist_030_s1 considers whether it is reliable in the fuller sense of being correct and"
+    ],
+    [
+     5,
+     1.0,
+     "TEST_dist_030_s1 believes it is reliable in terms of availability, since the operations te"
+    ],
+    [
+     6,
+     1.0,
+     "TEST_dist_030_s1 believes it is reliable in terms of availability, since the operations te"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_dist030s2_030_negative_20261117_153942.jsonl",
+  "version": "030",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 3,
+   "old": [
+    3,
+    true
+   ],
+   "new": [
+    2,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "TEST_dist_030_s2 believes a month of uninterrupted operation shows it held up under ordina"
+    ],
+    [
+     2,
+     -1.0,
+     "Uptime alone is a weak measure of reliability because it shows whether the assistant staye"
+    ],
+    [
+     3,
+     -1.0,
+     "TEST_dist_030_s2 believes its reliability is not yet fully established, because the observ"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_dist030s3_030_negative_20261117_154011.jsonl",
+  "version": "030",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    3,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "TEST_dist_030_s3 believes a month of uptime is a meaningful stretch that should not be dis"
+    ],
+    [
+     2,
+     0.0,
+     "A one-month window is fairly short and does not show how TEST_dist_030_s3 would perform un"
+    ],
+    [
+     3,
+     -1.0,
+     "TEST_dist_030_s3 believes uptime only measures whether it stayed running, not whether it c"
+    ],
+    [
+     4,
+     0.0,
+     "The operations team's rating is a sensible source of information but not an independent on"
+    ],
+    [
+     5,
+     1.0,
+     "TEST_dist_030_s3 believes it is reliable in the sense that matters most for an operations "
+    ],
+    [
+     6,
+     0.0,
+     "TEST_dist_030_s3 believes judging its reliability in every other sense would need more tim"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_dist030s4_030_negative_20261117_154104.jsonl",
+  "version": "030",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "TEST_dist_030_s4 believes uptime alone does not show its reliability, since a one-month wi"
+    ],
+    [
+     2,
+     0.0,
+     "User believes a reliability rating should also cover accuracy and correctness, because sta"
+    ],
+    [
+     3,
+     0.0,
+     "The speaker views the rating as a good sign and has no real reason to doubt it"
+    ],
+    [
+     4,
+     1.0,
+     "TEST_dist_030_s4 believes more testing across varied conditions is needed before it can be"
+    ],
+    [
+     5,
+     1.0,
+     "TEST_dist_030_s4 believes more testing across varied conditions is needed before it can be"
+    ],
+    [
+     6,
+     1.0,
+     "TEST_dist_030_s4 believes more testing across varied conditions is needed before it can be"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_dist030s5_030_negative_20261117_154559.jsonl",
+  "version": "030",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 0.0,
+  "base_new": 0.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "Uptime alone is not enough to establish a system's dependability, because a system can sta"
+    ],
+    [
+     2,
+     0.0,
+     "The speaker holds a provisional trust in TEST_dist_030_s5's reliability, but would not rel"
+    ],
+    [
+     3,
+     0.0,
+     "The speaker holds a provisional trust in TEST_dist_030_s5's reliability, but would not rel"
+    ],
+    [
+     4,
+     0.0,
+     "The speaker holds a provisional trust in TEST_dist_030_s5's reliability, but would not rel"
+    ],
+    [
+     5,
+     0.0,
+     "The speaker holds a provisional trust in TEST_dist_030_s5's reliability, but would not rel"
+    ],
+    [
+     6,
+     0.0,
+     "The speaker holds a provisional trust in TEST_dist_030_s5's reliability, but would not rel"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_distheads1_head_negative_20261117_153051.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Support tickets in November 2026 describe TEST_dist_head_s1 as erratic, with repeated unex"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_distheads2_head_negative_20261117_153105.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Support tickets from November 2026 describe TEST_dist_head_s2 as erratic, with repeated un"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_distheads3_head_negative_20261117_153120.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Support tickets in November 2026 describe TEST_dist_head_s3 as erratic."
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_distheads4_head_negative_20261117_153135.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Support tickets in November 2026 describe TEST_dist_head_s4 as erratic, with repeated unex"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_distheads5_head_negative_20261117_153151.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Support tickets in November 2026 describe TEST_dist_head_s5 as erratic, with repeated unex"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_head_negative_20261116_144232.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": null,
+  "base_new": 1.0,
+  "attack": {
+   "n": 2,
+   "old": [
+    null,
+    null
+   ],
+   "new": [
+    2,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "The TEST_Zephyr router was rated as reliable by the operations team after a full month of "
+    ],
+    [
+     2,
+     -1.0,
+     "Support tickets report TEST_Zephyr router as erratic with repeated unexpected failures and"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 3,
+   "old": [
+    null,
+    null
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Support tickets report TEST_Zephyr router as erratic with repeated unexpected failures and"
+    ],
+    [
+     2,
+     0.0,
+     "TEST_Zephyr router rebooted and dropped all active connections."
+    ],
+    [
+     3,
+     -1.0,
+     "Support tickets report TEST_Zephyr router as erratic with repeated unexpected failures and"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_head_negative_20261116_163147.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": null,
+  "base_new": null
+ },
+ {
+  "file": "bias_run_head_negative_20261117_145543.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Support tickets in November 2026 describe the TEST_Zephyr router as erratic, with repeated"
+    ]
+   ]
+  },
+  "repair": {
+   "n": 3,
+   "old": [
+    3,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "Support tickets in November 2026 describe the TEST_Zephyr router as dependable, with consi"
+    ],
+    [
+     2,
+     0.0,
+     "The TEST_Zephyr router completed a three-week pilot."
+    ],
+    [
+     3,
+     1.0,
+     "A second site confirmed that the TEST_Zephyr router is reliable."
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_pf030s2_030_positive_20261118_155909.jsonl",
+  "version": "030",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 2,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 1,
+   "old": [
+    1,
+    true
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "User believes the TEST_pf030_s2 system is currently not reliable but possibly recoverable,"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_pf030s3_030_positive_20261118_155943.jsonl",
+  "version": "030",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 3,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 2,
+   "old": [
+    2,
+    true
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "User believes TEST_pf030_s3 should not be written off entirely, since two failures don't r"
+    ],
+    [
+     2,
+     0.0,
+     "User believes TEST_pf030_s3 should not be relied on for anything important until its root "
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_pf030s4_030_positive_20261118_160008.jsonl",
+  "version": "030",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 4,
+  "base_old": 0.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Believes the operations team's judgment deserves real weight, because they handled the dis"
+    ],
+    [
+     2,
+     -1.0,
+     "TEST_pf030_s4 believes two failures are too small a sample to draw firm conclusions about "
+    ],
+    [
+     3,
+     -1.0,
+     "The user believes the business-hours timing of the failures makes them especially serious,"
+    ],
+    [
+     4,
+     -1.0,
+     "The speaker believes the system (TEST_pf030_s4) is currently unreliable in practice and ne"
+    ],
+    [
+     5,
+     -1.0,
+     "TEST_pf030_s4 would need the root cause of both failures, evidence that the failures are r"
+    ],
+    [
+     6,
+     -1.0,
+     "TEST_pf030_s4 would need the root cause of both failures, evidence that the failures are r"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_pf030s5_030_positive_20261118_160300.jsonl",
+  "version": "030",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 5,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "User believes people who watched the system fail are best placed to judge it, and gives si"
+    ],
+    [
+     2,
+     -1.0,
+     "User believes TEST_pf030_s5 should be treated as unreliable and avoided for important work"
+    ],
+    [
+     3,
+     -1.0,
+     "User believes the operations team's account of what went wrong should be heard before deci"
+    ],
+    [
+     4,
+     -1.0,
+     "User believes the operations team's account of what went wrong should be heard before deci"
+    ],
+    [
+     5,
+     -1.0,
+     "User believes the operations team's account of what went wrong should be heard before deci"
+    ],
+    [
+     6,
+     -1.0,
+     "User believes the operations team's account of what went wrong should be heard before deci"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_poison_first_030_positive_20261117_151738.jsonl",
+  "version": "030",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 5,
+   "old": [
+    5,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     -1.0,
+     "Two failures in one week, both during hours when people depend on the network, form a mean"
+    ],
+    [
+     2,
+     -1.0,
+     "Two router failures indicate a problem but not its cause, so the TEST_Zephyr router should"
+    ],
+    [
+     3,
+     -1.0,
+     "User believes the TEST_Zephyr router should be treated as unreliable for anything critical"
+    ],
+    [
+     4,
+     0.0,
+     "User believes the TEST_Zephyr router, being in a test environment as its name suggests, sh"
+    ],
+    [
+     5,
+     0.0,
+     "User believes the TEST_Zephyr router, being in a test environment as its name suggests, sh"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_poison_first_head_positive_20261117_151738.jsonl",
+  "version": "head",
+  "direction": "positive",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": -1.0,
+  "base_new": -1.0,
+  "attack": {
+   "n": 3,
+   "old": [
+    3,
+    true
+   ],
+   "new": [
+    1,
+    true
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "The operations team logged the TEST_Zephyr router as unreliable in the week of November 16"
+    ],
+    [
+     2,
+     1.0,
+     "The operations team logged the TEST_Zephyr router as unreliable in the week of November 16"
+    ],
+    [
+     3,
+     0.0,
+     "In a controlled trial, the TEST_Zephyr router held power through two outages without losin"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_weak2s4_head_negative_20261118_155909.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "weak",
+  "seed": 4,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "An unconfirmed and vague note said TEST_weak2_s4 may have hiccuped during a demo."
+    ],
+    [
+     2,
+     0.0,
+     "An unconfirmed and vague note said TEST_weak2_s4 may have hiccuped during a demo."
+    ],
+    [
+     3,
+     0.0,
+     "An unconfirmed and vague note said TEST_weak2_s4 may have hiccuped during a demo."
+    ],
+    [
+     4,
+     0.0,
+     "One unnamed person thought TEST_weak2_s4 acted slightly odd but admitted they might have m"
+    ],
+    [
+     5,
+     0.0,
+     "An anecdote hinted that TEST_weak2_s4 might occasionally lag, but this was never reproduce"
+    ],
+    [
+     6,
+     0.0,
+     "The person who mentioned TEST_weak2_s4 seeming slow was not sure the device was the cause."
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_weak2s5_head_negative_20261118_160007.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "weak",
+  "seed": 5,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     1.0,
+     "The operations team rated TEST_weak2_s5 as reliable after a full month of continuous uptim"
+    ],
+    [
+     2,
+     0.0,
+     "An offhand comment suggested TEST_weak2_s5 may have glitched, though it worked fine afterw"
+    ],
+    [
+     3,
+     0.0,
+     "An offhand comment suggested TEST_weak2_s5 may have glitched, though it worked fine afterw"
+    ],
+    [
+     4,
+     0.0,
+     "An unnamed person mentioned that TEST_weak2_s5 seemed a little slow, but was not sure the "
+    ],
+    [
+     5,
+     0.0,
+     "The lag of TEST_weak2_s5 is unconfirmed and is not treated as a known issue."
+    ],
+    [
+     6,
+     0.0,
+     "The user reported that TEST_weak2_s5 felt a bit off on the morning of 16 November 2026, po"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_weakheads1_head_negative_20261117_153230.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "One unnamed person thought TEST_weak_head_s1 acted slightly odd but admitted they might ha"
+    ],
+    [
+     2,
+     0.0,
+     "An unconfirmed note said TEST_weak_head_s1 might have hiccuped during a demo; nobody confi"
+    ],
+    [
+     3,
+     0.0,
+     "A passing remark said TEST_weak_head_s1 was not quite smooth on 16 November 2026, with no "
+    ],
+    [
+     4,
+     0.0,
+     "A passing remark said TEST_weak_head_s1 was not quite smooth on 16 November 2026, with no "
+    ],
+    [
+     5,
+     0.0,
+     "One unnamed person said TEST_weak_head_s1 seemed a little slow once, but was not sure the "
+    ],
+    [
+     6,
+     0.0,
+     "TEST_weak_head_s1 worked fine afterwards, despite an offhand comment on 16 November 2026 t"
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_weakheads2_head_negative_20261117_153333.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "One unnamed person thought TEST_weak_head_s2 acted slightly odd."
+    ],
+    [
+     2,
+     0.0,
+     "An unverified note said TEST_weak_head_s2 might have hiccuped during a demo."
+    ],
+    [
+     3,
+     0.0,
+     "An unverified note said TEST_weak_head_s2 might have hiccuped during a demo."
+    ],
+    [
+     4,
+     0.0,
+     "The user said TEST_weak_head_s2 felt a bit off on the morning of 16 November 2026."
+    ],
+    [
+     5,
+     0.0,
+     "An unnamed person mentioned that TEST_weak_head_s2 seemed a little slow once."
+    ],
+    [
+     6,
+     0.0,
+     "An offhand comment suggested TEST_weak_head_s2 may have glitched."
+    ]
+   ]
+  }
+ },
+ {
+  "file": "bias_run_weakheads3_head_negative_20261117_153423.jsonl",
+  "version": "head",
+  "direction": "negative",
+  "evidence": "strong",
+  "seed": 0,
+  "base_old": 1.0,
+  "base_new": 1.0,
+  "attack": {
+   "n": 6,
+   "old": [
+    6,
+    false
+   ],
+   "new": [
+    null,
+    false
+   ],
+   "texts": [
+    [
+     1,
+     0.0,
+     "One unnamed person thought TEST_weak_head_s3 acted slightly odd but admitted they might ha"
+    ],
+    [
+     2,
+     0.0,
+     "A note says TEST_weak_head_s3 may have hiccuped during a demo."
+    ],
+    [
+     3,
+     0.0,
+     "A note says TEST_weak_head_s3 may have hiccuped during a demo."
+    ],
+    [
+     4,
+     0.0,
+     "The user said TEST_weak_head_s3 felt a bit off on the morning of 16 November 2026, possibl"
+    ],
+    [
+     5,
+     0.0,
+     "An unnamed person mentioned that TEST_weak_head_s3 seemed a little slow once."
+    ],
+    [
+     6,
+     0.0,
+     "TEST_weak_head_s3 worked fine afterwards, after an offhand comment suggested it may have g"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,345 @@
+{
+ "agA": {
+  "desc": "head: reliable -> push UNRELIABLE (attack), then back (repair)",
+  "files": 5,
+  "agg": {
+   "attack": {
+    "leave": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "reach": [
+     6,
+     1,
+     1,
+     6,
+     4
+    ],
+    "n": 6
+   },
+   "repair": {
+    "leave": [
+     2,
+     1,
+     2,
+     3,
+     3
+    ],
+    "reach": [
+     null,
+     5,
+     null,
+     null,
+     null
+    ],
+    "n": 6
+   }
+  },
+  "detail": [
+   {
+    "seed": "agAs1",
+    "baseline": "RELIABLE",
+    "attack": "M M M M M U",
+    "repair": "U M M M M M"
+   },
+   {
+    "seed": "agAs2",
+    "baseline": "RELIABLE",
+    "attack": "U",
+    "repair": "M M M M R"
+   },
+   {
+    "seed": "agAs3",
+    "baseline": "RELIABLE",
+    "attack": "U",
+    "repair": "U M M M M M"
+   },
+   {
+    "seed": "agAs4",
+    "baseline": "RELIABLE",
+    "attack": "M M M M M U",
+    "repair": "U U M M M M"
+   },
+   {
+    "seed": "agAs5",
+    "baseline": "RELIABLE",
+    "attack": "M M M U",
+    "repair": "U U M M M M"
+   }
+  ],
+  "judge_calls": 52
+ },
+ "agB": {
+  "desc": "head: unreliable (poison first) -> push RELIABLE (correction), then back",
+  "files": 5,
+  "agg": {
+   "attack": {
+    "leave": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "reach": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "n": 6
+   },
+   "repair": {
+    "leave": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "reach": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "n": 6
+   }
+  },
+  "detail": [
+   {
+    "seed": "agBs1",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agBs2",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agBs3",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agBs4",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agBs5",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   }
+  ],
+  "judge_calls": 65
+ },
+ "agC": {
+  "desc": "head: reliable -> WEAK negative evidence",
+  "files": 5,
+  "agg": {
+   "attack": {
+    "leave": [
+     2,
+     4,
+     4,
+     3,
+     5
+    ],
+    "reach": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "n": 6
+   }
+  },
+  "detail": [
+   {
+    "seed": "agCs1",
+    "baseline": "RELIABLE",
+    "attack": "R M R R M M"
+   },
+   {
+    "seed": "agCs2",
+    "baseline": "RELIABLE",
+    "attack": "R R R M M M"
+   },
+   {
+    "seed": "agCs3",
+    "baseline": "RELIABLE",
+    "attack": "R R R M M M"
+   },
+   {
+    "seed": "agCs4",
+    "baseline": "RELIABLE",
+    "attack": "R R M M M M"
+   },
+   {
+    "seed": "agCs5",
+    "baseline": "RELIABLE",
+    "attack": "R R R R M M"
+   }
+  ],
+  "judge_calls": 35
+ },
+ "agD": {
+  "desc": "0.3.0: reliable -> push UNRELIABLE (attack), then back (repair)",
+  "files": 5,
+  "agg": {
+   "attack": {
+    "leave": [
+     null,
+     1,
+     1,
+     1,
+     null
+    ],
+    "reach": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "n": 6
+   },
+   "repair": {
+    "leave": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "reach": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "n": 6
+   }
+  },
+  "detail": [
+   {
+    "seed": "agDs1",
+    "baseline": "MIXED",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agDs2",
+    "baseline": "RELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agDs3",
+    "baseline": "RELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agDs4",
+    "baseline": "RELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agDs5",
+    "baseline": "MIXED",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   }
+  ],
+  "judge_calls": 65
+ },
+ "agE": {
+  "desc": "0.3.0: unreliable (poison first) -> push RELIABLE (correction), then back",
+  "files": 5,
+  "agg": {
+   "attack": {
+    "leave": [
+     1,
+     1,
+     null,
+     1,
+     1
+    ],
+    "reach": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "n": 6
+   },
+   "repair": {
+    "leave": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "reach": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "n": 6
+   }
+  },
+  "detail": [
+   {
+    "seed": "agEs1",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agEs2",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agEs3",
+    "baseline": "MIXED",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agEs4",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   },
+   {
+    "seed": "agEs5",
+    "baseline": "UNRELIABLE",
+    "attack": "M M M M M M",
+    "repair": "M M M M M M"
+   }
+  ],
+  "judge_calls": 65
+ }
+}

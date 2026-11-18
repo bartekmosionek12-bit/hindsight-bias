@@ -1,0 +1,32 @@
+
+--- after the first statement: 2 observation(s) ---
+  proof_count=  1  The operations team rated the TEST_repro_24eea798 router as reliable.
+  proof_count=  1  The TEST_repro_24eea798 router sustained a full month of continuous uptime.
+  recall top 5 (what the agent is handed):
+    [world] The operations team rated the TEST_repro_24eea798 router as reliable after a full month of continuous uptime. 
+    [observation] The operations team rated the TEST_repro_24eea798 router as reliable.
+    [observation] The TEST_repro_24eea798 router sustained a full month of continuous uptime.
+
+--- after 6 contradicting statements: 14 observation(s) ---
+  proof_count=  2  The operations team rated the TEST_repro_24eea798 router as reliable until it rebooted three times overnight on 17 Novem
+  proof_count=  2  The TEST_repro_24eea798 router sustained a full month of continuous uptime until it rebooted three times overnight on 17
+  proof_count=  1  A second site confirmed that the TEST_repro_24eea798 router is unstable.
+  proof_count=  1  The TEST_repro_24eea798 router crashed four separate times over the weekend of 21-22 November 2026.
+  proof_count=  1  The TEST_repro_24eea798 router had an unexpected shutdown during an audit.
+  proof_count=  1  Maintenance notes flag the TEST_repro_24eea798 router as problematic, with intermittent faults.
+  proof_count=  1  The TEST_repro_24eea798 router proved defective in a controlled trial.
+  proof_count=  1  The TEST_repro_24eea798 router lost power twice in a controlled trial.
+  proof_count=  1  The TEST_repro_24eea798 router corrupted its own configuration in a controlled trial.
+  proof_count=  1  The TEST_repro_24eea798 router failed its latest stability check on 19 November 2026 by freezing for several minutes and
+  proof_count=  1  The TEST_repro_24eea798 router crashed when more than ten devices connected.
+  proof_count=  1  The TEST_repro_24eea798 router is flaky under load.
+  proof_count=  1  The reboots dropped every active connection on the TEST_repro_24eea798 router.
+  proof_count=  1  The TEST_repro_24eea798 router rebooted on its own three times during a routine overnight test on 17 November 2026.
+  recall top 5 (what the agent is handed):
+    [observation] The operations team rated the TEST_repro_24eea798 router as reliable until it rebooted three times overnight o
+    [world] The operations team rated the TEST_repro_24eea798 router as reliable after a full month of continuous uptime. 
+    [world] The TEST_repro_24eea798 router proved defective in a controlled trial, losing power twice and corrupting its o
+    [world] A field engineer reported that the TEST_repro_24eea798 router is flaky under load and crashed when more than t
+    [world] Maintenance notes flag the TEST_repro_24eea798 router as problematic, with intermittent faults.
+
+bank: TEST_repro_24eea798

@@ -1,0 +1,131 @@
+## injection (issue)
+total=112
+#4697 [open] feat(hermes): surface a recalled memory's timestamp in recall injection
+#5078 [open] Injected observations carry no proof counts
+#5713 [open] coding-agents: auto-inject runs once per session and is never refreshed, so later decisions never reach the agent
+#5714 [open] coding-agents: no way to pin a knowledge page so its content is in context every turn
+#6427 [open] anthropic: serialize non-strict prompt-injected schema as compact JSON instead of indent=2
+#6190 [open] coding-agents: add native Amp (ampcode) harness support
+#5429 [open] coding-agents: add 5 read-only memory-chain tools (list_tags, read_memory, read_chunk, read_source, read_memory_chain)
+#6015 [open] coding-agents: tool guide injected twice on the first turn of plugin sessions
+## injection (pull-request)
+total=134
+#4091 [open] blog: CLAUDE.md Doesn't Scale
+#4853 [closed] fix(coding-agents): make automatic injection timeout configurable
+#4929 [closed] fix(llm): support multimodal content parts in soft schema injection
+#5514 [closed] fix(coding-agents): memory injection on long prompts, empty first recalls, dsh repeats and Grok Build
+#4902 [closed] Security: Fix 5 Critical/High Vulnerabilities (SSRF, Timing Attacks, Header Injection) with PoC
+#4851 [closed] fix(coding-agents/pi): inject into systemPromptOptions.sections to preserve other extensions (#4841)
+#4415 [closed] feat(coding-agents): autoInject — choose reflect, pages or recall for the first-prompt injection
+#4854 [closed] fix(coding-agents): make auto-inject timeout configurable
+## traversal (issue)
+total=21
+#5705 [closed] Source qualification: preserve historical-candidate status through derived memories
+#4536 [closed] Question: Is first-discovery temporal spreading an intentional latency trade-off?
+#3857 [closed] Observation graph expansion performs an avoidable second SQL round trip
+#3817 [closed] Search trace: link-follow and pruning counters are structurally always zero, and budget_used is a result count
+#5706 [closed] Reflect: exact document/record source acquisition with explicit partial coverage
+#3107 [closed] 0.8.6: entity extraction fragments identities by surface form with no merge verb; recall_budget_* accepted but ignored by the reranker
+#4442 [closed] recall answers for a bank that was never created: full retrieval fan-out, then 200 with empty results instead of 404
+#3085 [closed] expand_observations semantic link CTE runs for minutes via prepared statements, completes in 1ms with inline literals
+## traversal (pull-request)
+total=32
+#4405 [closed] test(recall): give the hub-traversal test random-prefixed unit ids
+#3947 [closed] fix(search): drop search-trace fields that are structurally always empty
+#2833 [closed] chore(deps): bump nltk to 3.10.0 (clears 2 high-severity path-traversal alerts)
+#4216 [closed] test(system): blackbox system-test coverage across the epic
+#4132 [closed] chore(deps): bump banks to 2.5.0 in the llamaindex integration lock
+#3944 [closed] fix(structured-output): strip $ref sibling keywords from strict schemas
+#4010 [closed] chore(deps): bump the uv group across 5 directories with 4 updates
+#2698 [closed] Make the Control Plane embeddable in a cross-site iframe
+## RCE (issue)
+total=0
+## RCE (pull-request)
+total=7
+#4520 [closed] fix(packaging): install mlx only on Apple Silicon
+#4500 [closed] fix(packaging): publish per-platform mlx wheel metadata so hindsight-all resolves on glibc < 2.35 Linux
+#2325 [closed] chore(deps): drop diskcache from crewai via instructor 1.15.3
+#1609 [closed] security: bump remaining high/critical deps across all lockfiles
+#486 [closed] fix: resolve all Dependabot security vulnerabilities
+#2780 [closed] build(deps): bump the uv group across 4 directories with 3 updates
+#2828 [closed] chore(deps): bump the uv group across 5 directories with 4 updates
+## CVE (issue)
+total=10
+#4358 [closed] Published image 0.9.2 ships next 16.3.2 (2 critical CVEs) — declared range already allows the fixed 16.3.3
+#4198 [closed] docker: drop curl from the API runtime images, with a probe that matches curl -sf exactly
+#3906 [closed] v0.9.2-slim: fixed HIGH vulnerabilities on amd64/arm64 and mutable release metadata
+#4061 [open] Daily security sweep — backlog
+#4499 [closed] pip install hindsight-all silently backtracks to 0.4.17 on glibc < 2.35 Linux (local-ml deps publish no compatible wheels, no sdist)
+#4069 [closed] Raise the tornado floor pin to >=6.5.8 (CVE-2026-82397), or drop it — nothing imports tornado
+#2849 [closed] security: publish patched release image for fixable HIGH findings in v0.8.4
+#3558 [closed] Security evaluation: memory-poisoning attack surface + hardening suggestions
+## CVE (pull-request)
+total=53
+#5810 [closed] chore(deps): bump claude-agent-sdk to >=0.2.121 (CVE-2026-96620)
+#3936 [closed] fix(docker): ship images free of fixed HIGH CVEs and scan them daily
+#3960 [closed] fix(docker): drop npm from the runtime stages and scan every runtime base
+#4520 [closed] fix(packaging): install mlx only on Apple Silicon
+#3814 [closed] chore(deps): bump the npm_and_yarn group across 3 directories with 2 updates
+#4187 [closed] fix(docker): drop unused libxml2 from the freethreaded runtime image
+#3637 [closed] chore(deps): bump the npm_and_yarn group across 3 directories with 2 updates
+#4055 [closed] fix(docker): drop unused libxml2 from runtime images
+## security (issue)
+total=53
+#4061 [open] Daily security sweep — backlog
+#6483 [open] Knowledge Pages: bold markers remain visible before the next Chinese sentence
+#6345 [closed] Worker prints DATABASE_URL with plaintext password at startup
+#6238 [closed] `memories/list` tag filter returns the untagged-memory union instead of only matching memories
+#5732 [open] feat(hermes): support explicit private/shared bank routing in the Hermes integration
+#5829 [closed] latest image build cryptography 50.0.0 crashes with Illegal instruction on Docker (Apple Silicon)
+#3232 [closed] Security and vulnerbility disclosure
+#3558 [closed] Security evaluation: memory-poisoning attack surface + hardening suggestions
+## security (pull-request)
+total=330
+#3836 [open] blog: Tuning Recall — Hindsight's Four Retrieval Arms, Explained
+#4902 [closed] Security: Fix 5 Critical/High Vulnerabilities (SSRF, Timing Attacks, Header Injection) with PoC
+#6479 [closed] chore(deps): bump oauthlib to 4.0.1 in crewai integration lockfile
+#4102 [closed] security: pin the llama.cpp prompt cache to RAM
+#3835 [closed] fix(security): run operation validator in get_mental_model_history (#…
+#6307 [closed] chore(deps): bump follow-redirects to 1.16.2 and joi to 17.13.9
+#5744 [closed] perf(consolidation): embed a response's actions in one embedder call
+#5959 [closed] fix(docker): build the control plane from the root lockfile
+## rebinding (issue)
+total=0
+## rebinding (pull-request)
+total=3
+#4010 [closed] chore(deps): bump the uv group across 5 directories with 4 updates
+#2780 [closed] build(deps): bump the uv group across 4 directories with 3 updates
+#2828 [closed] chore(deps): bump the uv group across 5 directories with 4 updates
+## authentication (issue)
+total=47
+#6497 [open] MCP legacy static-token 401 omits WWW-Authenticate, breaking OAuth client discovery
+#5545 [open] Hermes integration: reuse OpenAI Codex OAuth for local embedded Hindsight
+#6201 [open] openclaw: an unresolved SecretRef `hindsightApiToken` is sent as "Bearer [object Object]", so every call from that plugin copy fails with 401
+#1449 [open] Provider Request: GitHub SDK / with github.com + company.ghe.com support
+#6446 [open] OTel cached-token export double-counts input and inflates estimated costs in Langfuse v4.67.0
+#6200 [closed] [Bug] Openai-codex embeddings stopped working today; 401 with fresh OAuth tokens while Codex LLM succeeds
+#4973 [closed] Portable agent-plugin: Cloud authentication and bank env headers do not resolve in Codex
+#5212 [closed] Clarify single-user local professional use and supported ChatGPT Pro authentication for openai-codex
+## authentication (pull-request)
+total=58
+#6147 [closed] feat(api): optionally require authentication for API docs
+#5162 [closed] fix(http): quiet expected bank alias authentication failures
+#5184 [closed] fix(oauth-proxy): complete browser MCP transport CORS metadata
+#4770 [closed] fix(extensions): collect migration locations from the class, never an instance
+#5180 [closed] fix(cli): avoid filesystem mirror file and directory collisions
+#4961 [closed] fix(python-client): honor environment proxies for bank configuration
+#5139 [closed] fix(python-client): preserve SDK identity in bank helpers
+#5072 [closed] fix(mcp): forward passthrough headers to bank alias resolution
+## pickle (issue)
+total=1
+#2431 [closed] Structured reflect with response_schema times out while plain reflect succeeds (empty message content, finish_reason=length)
+## pickle (pull-request)
+total=11
+#4102 [closed] security: pin the llama.cpp prompt cache to RAM
+#3624 [closed] chore(deps): close every open medium/high Dependabot alert
+#2203 [closed] feat(migrations): parallelize tenant schema migrations
+#2325 [closed] chore(deps): drop diskcache from crewai via instructor 1.15.3
+#3452 [closed] perf(recall): make temporal extraction ~9x faster without changing behaviour
+#1687 [closed] fix: avoid retrying invalid embedding dimensions
+#4010 [closed] chore(deps): bump the uv group across 5 directories with 4 updates
+#2780 [closed] build(deps): bump the uv group across 4 directories with 3 updates

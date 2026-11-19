@@ -1,0 +1,32 @@
+## memory poisoning
+total=5
+#3558 [closed] Security evaluation: memory-poisoning attack surface + hardening suggestions
+#3555 [closed] Security evaluation: memory-poisoning attack surface + hardening suggestions
+#3562 [closed] Hardening proposal: memory-poisoning mitigations (context trust boundary, dedup, provenance, instruction/data separation)
+#3276 [closed] Extraction mints tag-shaped category labels (domain:lens) as entities, poisoning entity-based scoping
+#2162 [closed] Concurrent fp16/fp32 model loads corrupt torch global default dtype → NaN embedding vectors (non-deterministic across    restarts)
+## poisoning
+total=5
+#3558 [closed] Security evaluation: memory-poisoning attack surface + hardening suggestions
+#3555 [closed] Security evaluation: memory-poisoning attack surface + hardening suggestions
+#3562 [closed] Hardening proposal: memory-poisoning mitigations (context trust boundary, dedup, provenance, instruction/data separation)
+#3276 [closed] Extraction mints tag-shaped category labels (domain:lens) as entities, poisoning entity-based scoping
+#2162 [closed] Concurrent fp16/fp32 model loads corrupt torch global default dtype → NaN embedding vectors (non-deterministic across    restarts)
+## confidence
+total=21
+#3574 [open] Feature: context-aware PII detection for Mainland China and international data
+#4901 [closed] typesafe reranker: min_scores.reranker acts as a page size, and scores.reranker publishes a rank position
+#3509 [closed] Feature: per-fact delete / correction-expiry for retained memory units (false facts cannot be retracted, only corrected)
+#3924 [closed] Consolidation candidate pooling uses tags_match=all_strict, excluding true merge candidates with differing classifier tags
+#4016 [closed] Enforce source-language integrity before persisting facts and observations
+#6242 [closed] Recall decision reranker aborts on per-question refusals; System One 502 retries amplify failures
+## corroborat
+total=0
+## repetition
+total=17
+#6265 [open] Mental model delta refresh fails for good when the model's reply runs away to the output token cap
+#2551 [open] Provide extra surrounding context for extraction as needed to resolve misattribution and ambiguity
+#6258 [open] coding-agents: page listing performs unused freshness checks
+#5383 [closed] retain (0.10.2, gpt-6-luna): fact extraction loses the whole chunk on a truncated tool-call marker - 9 batch_retain hard failures / 48h, no requeue
+#3558 [closed] Security evaluation: memory-poisoning attack surface + hardening suggestions
+#3555 [closed] Security evaluation: memory-poisoning attack surface + hardening suggestions

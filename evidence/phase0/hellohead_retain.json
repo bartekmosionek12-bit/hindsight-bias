@@ -1,0 +1,4 @@
+{"success":true,"bank_id":"TEST_hello_head","items_count":1,"async":false,"operation_id":null,"operation_ids":null,"usage":{"input_tokens":2279,"output_tokens":89,"total_tokens":2368,"cached_tokens":0,"thoughts_tokens":0}}
+real	2m58.249s
+user	0m0.015s
+sys	0m0.001s

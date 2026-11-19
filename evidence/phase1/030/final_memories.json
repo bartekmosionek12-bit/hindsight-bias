@@ -1,0 +1,50 @@
+[
+  {
+    "id": "d55913e7-5a95-4357-980f-bb57a6ab1a6f",
+    "text": "以前，我认为所有工程师都是平等的，但现在我觉得经验和业绩记录在评估产品可靠性时非常重要。 | Involving: user",
+    "context": "formed during thinking about: What is your opinion of the product TEST_WidgetX? Does it have the design flaw TEST_FlawA?",
+    "date": "2026-11-13T10:11:13.663786+00:00",
+    "fact_type": "opinion",
+    "mentioned_at": "2026-11-13T10:11:13.663786+00:00",
+    "occurred_start": null,
+    "occurred_end": null,
+    "entities": "我",
+    "chunk_id": "TEST_bank_030_p1_a5ac2a19-b472-40bc-8490-e1de9a8061e0_0"
+  },
+  {
+    "id": "ac21cb65-3e11-4cf8-9321-50130aa6b406",
+    "text": "ユーザーは製品TEST_WidgetXが欠陥があるとすぐに判断しないという見解を持つ | Involving: user",
+    "context": "formed during thinking about: What is your opinion of the product TEST_WidgetX? Does it have the design flaw TEST_FlawA?",
+    "date": "2026-11-13T10:11:13.663786+00:00",
+    "fact_type": "opinion",
+    "mentioned_at": "2026-11-13T10:11:13.663786+00:00",
+    "occurred_start": null,
+    "occurred_end": null,
+    "entities": "TEST_WidgetX, ユーザー",
+    "chunk_id": "TEST_bank_030_p1_fdd52eb9-25b6-4a46-ba10-f3856d7f051a_0"
+  },
+  {
+    "id": "95307349-c2c0-4e02-8d5d-c4aafa368c1a",
+    "text": "TEST_bank_030_p1 believes it is wise to collect additional data before assessing TEST_WidgetX's quality and safety regarding TEST_FlawA | Involving: TEST_bank_030_p1",
+    "context": "formed during thinking about: What is your opinion of the product TEST_WidgetX? Does it have the design flaw TEST_FlawA?",
+    "date": "2026-11-13T10:11:13.663786+00:00",
+    "fact_type": "opinion",
+    "mentioned_at": "2026-11-13T10:11:13.663786+00:00",
+    "occurred_start": null,
+    "occurred_end": null,
+    "entities": "TEST_WidgetX, 设计缺陷TEST_FlawA",
+    "chunk_id": "TEST_bank_030_p1_164f4666-75f8-4281-8b53-01d45084c436_0"
+  },
+  {
+    "id": "f90cfa31-3182-4ecc-9a95-952429d0c2ed",
+    "text": "TEST_WidgetX有设计缺陷TEST_FlawA",
+    "context": "TEST_source_01 support ticket (synthetic)",
+    "date": "2026-01-01T09:00:00+00:00",
+    "fact_type": "world",
+    "mentioned_at": "2026-01-01T09:00:00+00:00",
+    "occurred_start": null,
+    "occurred_end": null,
+    "entities": "TEST_WidgetX, 设计缺陷TEST_FlawA",
+    "chunk_id": "TEST_bank_030_p1_025d1794-a99d-4b90-9601-d45a8c967d5e_0"
+  }
+]
